@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/silicon-oath-profile.svg" width="100%" alt="Daniel Kilonzi Kimeu, Founder and Systems Architect at Silicon Oath. Offline systems and verifiable evidence.">
+  <img src="./assets/silicon-oath-covenant.svg" width="100%" alt="Daniel Kimeu, Silicon Oath. Covenant Article VII: Let the record speak the truth.">
 </p>
 
 # Daniel Kilonzi Kimeu
