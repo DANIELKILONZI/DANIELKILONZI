@@ -2,33 +2,29 @@
   <img src="./assets/silicon-oath-profile.svg" width="100%" alt="Daniel Kilonzi Kimeu, Founder and Systems Architect at Silicon Oath. Offline systems and verifiable evidence.">
 </p>
 
-[**Silicon Oath**](https://danielkilonzi.github.io/silicon-oath/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/)
+# Daniel Kilonzi Kimeu
 
-## What I’m building
+**Founder & Systems Architect, Silicon Oath · Kenya**
 
-I build systems that keep working when the network drops and leave evidence other people can verify.
+I build systems for two conditions I care about: the network can disappear, and the next person needs to verify what happened without taking my word for it.
 
-**Silicon Oath** turns an ordinary Android handset into an offline inspection station. On supported devices, it records authorized diagnostics and signs the findings so a repairer, lender, or insurer can check the same record. Each record separates observations from what still needs another check.
+[Silicon Oath](https://danielkilonzi.github.io/silicon-oath/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
-The inspection workflow is deployed in **three Kenyan repair shops**. Financed handsets are the first market. The test for a partner pilot: can two teams make a decision from the same record without inspecting the same handset twice?
+## Start here: change one finding
 
-[**Explore a partner pilot →**](https://www.linkedin.com/company/silicon-oath/services/request-proposal)
+A phone can ring while its display stays dark. A repair ticket that says “dead” loses the distinction. Silicon Oath turns an ordinary Android handset into an offline inspection station for supported devices. It signs what the technician observed and leaves what they couldn't establish visible to the next team.
 
-## Selected engineering work
+**[Open the signed record](https://danielkilonzi.github.io/silicon-oath/#verify).** Change the display finding and watch verification fail. [Run the same synthetic example outside the app with OpenSSL](https://github.com/DANIELKILONZI/silicon-oath#verify-outside-silicon-oath) or [see the test run](https://github.com/DANIELKILONZI/silicon-oath/actions/runs/48549797941). The signature checks whether the record changed, not whether the observation was right.
 
-[**Silicon Oath Verification Kit**](https://github.com/DANIELKILONZI/silicon-oath/releases/tag/verification-v0.1.0) · Offline evidence verification
+The inspection workflow is deployed in **three Kenyan repair shops**. The next question is commercial: can two teams use one inspection without repeating the work? [Discuss a partner pilot](https://www.linkedin.com/company/silicon-oath/services/request-proposal).
 
-Run a signed sample inspection locally, change one finding, and see the signature fail. Includes reproducible tests for modified records and mismatched keys.
+## Three other things you can reproduce
 
-**[Offline-First Internet Layer](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer)** · *Resilient networking*  
-[Reproduce a disconnect and rejoin](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer#reproduce-a-disconnect-and-rejoin): two peers keep writing offline, one reloads from disk, and they exchange only the missing messages when the simulated link returns.
+**[Offline-First Internet Layer](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer#reproduce-a-disconnect-and-rejoin) · Reconnect without resending everything**  
+Two peers write during a simulated split. One reloads its store from disk. On rejoin, they transfer only the two missing messages; a repeat sync transfers no message bodies. [Test run](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer/actions/runs/48551881639)
 
-**[Human-Readable Binary Protocol](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol)** · *Protocol design*  
-Printable type tags make the bytes easier to inspect. [Run the cross-language check](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol#see-the-bytes-in-60-seconds) to reproduce matching JavaScript and Python wire output and decode it both ways.
+**[Human-Readable Binary Protocol](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol#see-the-bytes-in-60-seconds) · Follow 28 bytes by eye**  
+Read the type tags in one wire sample. Then run JavaScript and Python against three fixed vectors and check that both produce the same bytes and decode each other’s output. [Test run](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol/actions/runs/48551425175)
 
-**[Mobile Money Fraud DNA](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System)** · *Financial infrastructure*  
-[Run a synthetic analyst review](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System#run-a-synthetic-analyst-review) to compare baseline and flagged activity and see how the API explains a flag with related-account context.
-
----
-
-Based in Kenya · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
+**[Mobile Money Fraud DNA](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System#run-a-synthetic-analyst-review) · Explain a flag before anyone acts on it**  
+Compare baseline and flagged synthetic accounts, then inspect the reasons and related-account graph a human analyst would review. The demo does not measure accuracy on real traffic. [Test run and review card](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System/actions/runs/48552458024)
