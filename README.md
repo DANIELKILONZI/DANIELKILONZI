@@ -10,6 +10,8 @@ I build systems for two conditions I care about: the network can disappear, and 
 
 [Silicon Oath](https://danielkilonzi.github.io/silicon-oath/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
+> **[Engineering Fieldbook](./FIELDNOTES.md)** · Four systems, their reproducible tests, and where each claim stops.
+
 ## Start here: change one finding
 
 A phone can ring while its display stays dark. A repair ticket that says “dead” loses the distinction. Silicon Oath turns an ordinary Android handset into an offline inspection station for supported devices. It signs what the technician observed and leaves what they couldn't establish visible to the next team.
