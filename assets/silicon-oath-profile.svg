@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
+<title id="title">Daniel Kilonzi Kimeu — Silicon Oath</title><desc id="desc">Founder and Systems Architect. Offline systems and verifiable evidence. A geometric device-evidence seal in gold.</desc>
+<defs>
+ <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101715"/><stop offset="1" stop-color="#1d322a"/></linearGradient>
+ <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#a2c6af" opacity=".2"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#101715"/><stop offset=".58" stop-color="#101715" stop-opacity=".95"/><stop offset="1" stop-color="#101715" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="360" rx="18" fill="url(#ink)"/>
+<rect x="1" y="1" width="1198" height="358" rx="17" fill="none" stroke="#496458"/>
+<path d="M770 1h409a19 19 0 0 1 20 20v318a20 20 0 0 1-20 20H770z" fill="url(#dots)"/>
+<path d="M730 62h123l50 52m-173 179h123l50-52m171-102h83m-73 42h73m-94 41h94" fill="none" stroke="#8eb6a0" stroke-opacity=".48" stroke-width="1.4"/>
+<g transform="translate(1000 178)" fill="none" stroke="#edc27b">
+ <circle r="111" stroke-width="1.2" stroke-opacity=".33" stroke-dasharray="3 7"/>
+ <circle r="91" stroke-width="1.4" stroke-opacity=".65"/>
+ <circle r="69" stroke-width="1.4" stroke-opacity=".34"/>
+ <path d="M0-65 64 0 0 65-64 0Z" stroke-width="2"/>
+ <path d="M0-34 34 0 0 34-34 0Z" fill="#edc27b" fill-opacity=".10" stroke-width="1.5"/>
+ <path d="m-13 0 9 9L15-10" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+ <circle cx="-91" r="4" fill="#edc27b"/><circle cx="91" r="4" fill="#edc27b"/>
+ <path d="M-18-101h36m-36 202h36" stroke-opacity=".8"/>
+</g>
+<rect x="35" y="30" width="850" height="300" fill="url(#fade)"/>
+<g font-family="system-ui, sans-serif">
+ <text x="66" y="78" fill="#edc27b" font-size="24" font-weight="700" letter-spacing="5">SILICON OATH / KENYA</text>
+ <text x="62" y="162" fill="#faf2df" font-size="66" font-weight="730" letter-spacing="-2.4">Daniel Kilonzi Kimeu</text>
+ <text x="66" y="222" fill="#d1e2d7" font-size="36" font-weight="500">Founder &amp; Systems Architect</text>
+ <path d="M66 261h66" stroke="#edc27b" stroke-width="3"/>
+ <text x="66" y="317" fill="#d1e2d7" font-size="29">Offline systems. Verifiable evidence.</text>
+</g></svg>
