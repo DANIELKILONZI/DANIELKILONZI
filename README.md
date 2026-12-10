@@ -16,6 +16,10 @@ The inspection workflow is deployed in **three Kenyan repair shops**. Financed h
 
 ## Selected engineering work
 
+[**Silicon Oath Verification Kit**](https://github.com/DANIELKILONZI/silicon-oath/releases/tag/verification-v0.1.0) · Offline evidence verification
+
+Run a signed sample inspection locally, change one finding, and see the signature fail. Includes reproducible tests for modified records and mismatched keys.
+
 **[Offline-First Internet Layer](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer)** · *Resilient networking*  
 Direct device-to-device messaging with store-and-forward delivery. Start with the demo to see how messages move without a continuous network connection.
 
