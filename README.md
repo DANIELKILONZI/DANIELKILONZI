@@ -27,7 +27,7 @@ Run a signed sample inspection locally, change one finding, and see the signatur
 Printable type tags make the bytes easier to inspect. [Run the cross-language check](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol#see-the-bytes-in-60-seconds) to reproduce matching JavaScript and Python wire output and decode it both ways.
 
 **[Mobile Money Fraud DNA](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System)** · *Financial infrastructure*  
-A prototype that traces suspicious transaction patterns with graph analysis and turns its findings into readable case summaries.
+[Run a synthetic analyst review](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System#run-a-synthetic-analyst-review) to compare baseline and flagged activity and see how the API explains a flag with related-account context.
 
 ---
 
