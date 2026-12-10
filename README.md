@@ -1,23 +1,30 @@
-# Daniel Kilonzi Kimeu
+<p align="center">
+  <img src="./assets/silicon-oath-profile.svg" width="100%" alt="Daniel Kilonzi Kimeu, Founder and Systems Architect at Silicon Oath. Offline systems and verifiable evidence.">
+</p>
 
-**Founder & Systems Architect, Silicon Oath** · Kenya
+[**Silicon Oath**](https://danielkilonzi.github.io/silicon-oath/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/)
 
-I build systems that keep working when the network drops, and leave evidence someone else can verify. My work spans offline networking, protocol design, applied cryptography, and mobile-money risk.
+## What I’m building
 
-### Silicon Oath
+I build systems that keep working when the network drops and leave evidence other people can verify.
 
-An offline evidence layer for physical devices. An ordinary Android handset becomes the inspection station. On supported hardware, it runs authorized diagnostics and signs a condition record that a repairer, lender, or insurer can verify. The record distinguishes what was observed from what remains unknown.
+**Silicon Oath** turns an ordinary Android handset into an offline inspection station. On supported devices, it records authorized diagnostics and signs the findings so a repairer, lender, or insurer can check the same record. Each record separates observations from what still needs another check.
 
-The workflow is deployed in three Kenyan repair shops. We're starting with financed and insured handsets and testing whether two teams can use the same record without repeating the inspection.
+The inspection workflow is deployed in **three Kenyan repair shops**. Financed handsets are the first market. The test for a partner pilot: can two teams make a decision from the same record without inspecting the same handset twice?
 
-[Silicon Oath website](https://danielkilonzi.github.io/silicon-oath/) · [The Machine Is the Missing Witness](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Discuss a pilot](https://www.linkedin.com/company/silicon-oath/services/request-proposal)
+[**Explore a partner pilot →**](https://www.linkedin.com/company/silicon-oath/services/request-proposal)
 
-### Selected public work
+## Selected engineering work
 
-| Project | What it explores |
-| --- | --- |
-| [Offline-First Internet Layer](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer) | Direct device communication and store-and-forward delivery when a network isn't available. |
-| [Human-Readable Binary Protocol](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol) | A binary encoding designed to be readable in a hex dump, with ports in C, Rust, Python and JavaScript. |
-| [Mobile Money Fraud DNA](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System) | A prototype for surfacing suspicious transaction patterns with graph analysis and explainable case summaries. |
+**[Offline-First Internet Layer](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer)** · *Resilient networking*  
+Direct device-to-device messaging with store-and-forward delivery. Start with the demo to see how messages move without a continuous network connection.
 
-[LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Silicon Oath on LinkedIn](https://www.linkedin.com/company/silicon-oath/)
+**[Human-Readable Binary Protocol](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol)** · *Protocol design*  
+A binary encoding designed to remain readable in a hex dump, with implementations in C, Rust, Python, and JavaScript.
+
+**[Mobile Money Fraud DNA](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System)** · *Financial infrastructure*  
+A prototype that traces suspicious transaction patterns with graph analysis and turns its findings into readable case summaries.
+
+---
+
+Based in Kenya · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
