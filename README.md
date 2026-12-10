@@ -21,7 +21,7 @@ The inspection workflow is deployed in **three Kenyan repair shops**. Financed h
 Run a signed sample inspection locally, change one finding, and see the signature fail. Includes reproducible tests for modified records and mismatched keys.
 
 **[Offline-First Internet Layer](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer)** · *Resilient networking*  
-Direct device-to-device messaging with store-and-forward delivery. Start with the demo to see how messages move without a continuous network connection.
+[Reproduce a disconnect and rejoin](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer#reproduce-a-disconnect-and-rejoin): two peers keep writing offline, one reloads from disk, and they exchange only the missing messages when the simulated link returns.
 
 **[Human-Readable Binary Protocol](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol)** · *Protocol design*  
 Printable type tags make the bytes easier to inspect. [Run the cross-language check](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol#see-the-bytes-in-60-seconds) to reproduce matching JavaScript and Python wire output and decode it both ways.
