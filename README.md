@@ -8,9 +8,13 @@
 
 I build systems for two conditions I care about: the network can disappear, and the next person needs to verify what happened without taking my word for it.
 
-[Silicon Oath](https://danielkilonzi.github.io/silicon-oath/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
+| If you're here to… | Start with… |
+| --- | --- |
+| See what I built | [Change one finding in a signed inspection](https://danielkilonzi.github.io/silicon-oath/#verify). The public sample verifies in your browser. |
+| Review how I engineer | [Read the Engineering Fieldbook](./FIELDNOTES.md). Four systems, with runnable tests, pinned source, and what each result does not prove. |
+| Try Silicon Oath in your workflow | [Propose a paid pilot](https://www.linkedin.com/company/silicon-oath/services/request-proposal): one returns, repair, or claims decision, five authorized test phones, and a comparison against your current process. |
 
-> **[Engineering Fieldbook](./FIELDNOTES.md)** · Four systems, their reproducible tests, and where each claim stops.
+[Silicon Oath](https://danielkilonzi.github.io/silicon-oath/) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
 ## Start here: change one finding
 
@@ -18,7 +22,7 @@ A phone can ring while its display stays dark. A repair ticket that says “dead
 
 **[Open the signed record](https://danielkilonzi.github.io/silicon-oath/#verify).** Change the display finding and watch verification fail. [Run the same synthetic example outside the app with OpenSSL](https://github.com/DANIELKILONZI/silicon-oath#verify-outside-silicon-oath) or [see the test run](https://github.com/DANIELKILONZI/silicon-oath/actions/runs/48549797941). The signature checks whether the record changed, not whether the observation was right.
 
-The inspection workflow is deployed in Kenyan repair workflows. The next question is commercial: can two teams use one inspection without repeating the work? [Discuss a partner pilot](https://www.linkedin.com/company/silicon-oath/services/request-proposal).
+The inspection workflow is deployed in Kenya. The next question is whether two teams can make the handoff without repeating work; the pilot measures that rather than assuming it.
 
 ## Three other things you can reproduce
 
