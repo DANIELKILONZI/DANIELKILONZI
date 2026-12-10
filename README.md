@@ -18,7 +18,7 @@ A phone can ring while its display stays dark. A repair ticket that says “dead
 
 **[Open the signed record](https://danielkilonzi.github.io/silicon-oath/#verify).** Change the display finding and watch verification fail. [Run the same synthetic example outside the app with OpenSSL](https://github.com/DANIELKILONZI/silicon-oath#verify-outside-silicon-oath) or [see the test run](https://github.com/DANIELKILONZI/silicon-oath/actions/runs/48549797941). The signature checks whether the record changed, not whether the observation was right.
 
-The inspection workflow is deployed in **three Kenyan repair shops**. The next question is commercial: can two teams use one inspection without repeating the work? [Discuss a partner pilot](https://www.linkedin.com/company/silicon-oath/services/request-proposal).
+The inspection workflow is deployed in Kenyan repair workflows. The next question is commercial: can two teams use one inspection without repeating the work? [Discuss a partner pilot](https://www.linkedin.com/company/silicon-oath/services/request-proposal).
 
 ## Three other things you can reproduce
 
