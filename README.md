@@ -12,7 +12,7 @@ I build systems for two conditions I care about: the network can disappear, and 
 | --- | --- |
 | See what I built | [Change one finding in a signed inspection](https://danielkilonzi.github.io/silicon-oath/#verify). The public sample verifies in your browser. |
 | Review how I engineer | [Read the Engineering Fieldbook](./FIELDNOTES.md). Four systems, with runnable tests, pinned source, and what each result does not prove. |
-| Try Silicon Oath in your workflow | [Propose a paid pilot](https://www.linkedin.com/company/silicon-oath/services/request-proposal): one returns, repair, or claims decision, five authorized test phones, and a comparison against your current process. |
+| Try Silicon Oath in your workflow | [Propose a paid pilot](https://danielkilonzi.github.io/silicon-oath/#pilot): one returns, repair, or claims decision, five authorized test phones, and a comparison against your current process. |
 
 [Silicon Oath](https://danielkilonzi.github.io/silicon-oath/) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
