@@ -16,13 +16,15 @@ I build systems for two conditions I care about: the network can disappear, and 
 
 [Silicon Oath](https://danielkilonzi.github.io/silicon-oath/) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
-## Start here: change one finding
+## The Second Bench: one finding, two stories
 
-A phone can ring while its display stays dark. A repair ticket that says “dead” loses the distinction. Silicon Oath turns an ordinary Android handset into an offline inspection station for supported devices. It signs what the technician observed and leaves what they couldn't establish visible to the next team.
+A returned phone rings. Its screen stays dark. If the next person sees “display passed” instead, they might put it back in stock. Which record would you act on?
 
-**[Open the signed record](https://danielkilonzi.github.io/silicon-oath/#verify).** Change the display finding and watch verification fail. [Run the same synthetic example outside the app with OpenSSL](https://github.com/DANIELKILONZI/silicon-oath#verify-outside-silicon-oath) or [see the test run](https://github.com/DANIELKILONZI/silicon-oath/actions/runs/48549797941). The signature checks whether the record changed, not whether the observation was right.
+1. **[Make the call in your browser](https://danielkilonzi.github.io/silicon-oath/#verify).** Change the display finding and see the signature fail. The sample is synthetic; the check is real.
+2. **[Download the current verification kit](https://github.com/DANIELKILONZI/silicon-oath/releases/latest).** Run the same example with OpenSSL. The original verifies; either a rewritten finding or a single extra newline is rejected. [See the CI evidence](https://github.com/DANIELKILONZI/silicon-oath/actions/runs/48549797941).
+3. **[Bring one decision to a paid pilot](https://danielkilonzi.github.io/silicon-oath/#pilot).** On five authorized test handsets, compare your usual handoff with a signed record. Measure time to decision, repeat checks, and what the receiving team still can’t verify.
 
-The inspection workflow is deployed in Kenya. The next question is whether two teams can make the handoff without repeating work; the pilot measures that rather than assuming it.
+A valid signature can show the record stayed intact under the key used to verify it. It doesn’t establish that the technician made the right call.
 
 ## Three other things you can reproduce
 
