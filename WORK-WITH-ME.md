@@ -6,18 +6,28 @@ Tell me what the device should do, what it actually does, and what must stay unt
 
 ## Start with the job your team owns
 
-### Operations and IT · Put one tablet to work
-For a reception desk, queue, meeting room or staff station. Bring a compatible tablet model, the one screen it needs to show and the person who will update it. Agree what staff should see after a restart or when the connection drops.
+### Operations and facilities · One screen that tells the truth
+For a reception desk, queue, meeting room or staff station. Start with one compatible tablet and one owner for the content. At handover, your staff should know how to update the screen, what a restart does, and what the display says when its information is out of date.
 
-[Run the stale screen test](./STALE-SCREEN-TEST.md) · [Try a room-panel failure simulation](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#tt-failure-test) · [Scope one screen](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen)
+[Try the stale screen test](./STALE-SCREEN-TEST.md) · [Scope one screen](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen)
 
-### Product and field teams · Rehearse one failure before launch
-For an Android release or a survey going into the field. Bring one workflow, a target device and a result a supervisor or developer can check. For offline surveys, that might be one dummy interview arriving once after a disconnect and restart.
+### Dispatch and customer operations · One WhatsApp request that survives a shift change
+Start with one repeat request: move a pickup, change a booking, or escalate a missed delivery. Rehearse it with dummy messages. The next person should be able to see who owns it, what was confirmed, and what the customer was told without reading the whole chat.
+
+[Try the Answered Chat Test](./ANSWERED-CHAT-TEST.md) · [Scope one request](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-automation)
+
+### Fleet IT · One device you can set up again
+Start with one authorized Android device and one staff role. Agree which app or features the role needs and who can maintain the setup. At handover, IT gets the known configuration and a checklist for provisioning the next compatible device.
+
+[Scope the first managed device](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-fleet)
+
+### Product and field teams · One workflow that has to survive a restart
+Start with one Android workflow and a test account. A field team might ask whether a saved dummy interview arrives exactly once after a disconnect and restart. A release team might ask whether a bug repeats on the models it actually ships to. You get the result by device and the steps to reproduce it.
 
 [Read the one-phone rehearsal](./FIELD-READINESS.md) · [Scope a field check](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-field) · [Scope a release test](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-qa)
 
-### Repair and IT teams · Find the fault before a reset
-For boot loops, heat, a dark screen or an intermittent fault. Bring one symptom, any known change before it started and what must be preserved. Get a handoff that separates what was observed from what still needs checking.
+### Repair and IT · One fault, before anyone resets the device
+The phone rings. The screen stays dark. There’s nothing to tap. That’s a finding, not a reason to order a screen. Start with the symptom and what must stay untouched. You get a record of what was observed, what remains unknown, and the next check worth doing.
 
 [See a sample Bench Record](./BENCH-RECORD.md) · [Scope a diagnosis](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-recovery)
 
@@ -45,6 +55,6 @@ For boot loops, heat, a dark screen or an intermittent fault. Bring one symptom,
 
 ## A first message is enough
 
-> Hi Daniel, we’re using [device model or app] and need it to [job]. Right now it [symptom or gap]. We need to keep [what must not be reset, changed, or shared] untouched. Can we start with one?
+> Hi Daniel, I own [workflow] for [team]. Right now [specific failure]. We’d know the first job worked if [what we could see or verify]. We need to keep [what must stay untouched] as is.
 
 [Message me on LinkedIn](https://www.linkedin.com/in/daniel-kimeu/). Leave out passwords, device identifiers, client files, and customer records.
