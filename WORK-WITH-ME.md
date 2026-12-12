@@ -4,7 +4,24 @@
 
 Tell me what the device should do, what it actually does, and what must stay untouched. We’ll agree what to check and what you’ll get back before work starts.
 
-## Jobs you can send me
+## Start with the job your team owns
+
+### Operations and IT · Put one tablet to work
+For a reception desk, queue, meeting room or staff station. Bring a compatible tablet model, the one screen it needs to show and the person who will update it. Agree what staff should see after a restart or when the connection drops.
+
+[Try a room-panel failure simulation](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#tt-failure-test) · [Scope one screen](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen)
+
+### Product and field teams · Rehearse one failure before launch
+For an Android release or a survey going into the field. Bring one workflow, a target device and a result a supervisor or developer can check. For offline surveys, that might be one dummy interview arriving once after a disconnect and restart.
+
+[Read the one-phone rehearsal](./FIELD-READINESS.md) · [Scope a field check](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-field) · [Scope a release test](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-qa)
+
+### Repair and IT teams · Find the fault before a reset
+For boot loops, heat, a dark screen or an intermittent fault. Bring one symptom, any known change before it started and what must be preserved. Get a handoff that separates what was observed from what still needs checking.
+
+[See a sample Bench Record](./BENCH-RECORD.md) · [Scope a diagnosis](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-recovery)
+
+## Full service catalog
 
 | If this sounds familiar | A sensible first job | What you can take back to your team |
 | --- | --- | --- |
