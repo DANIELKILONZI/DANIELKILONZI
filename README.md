@@ -8,15 +8,19 @@
 
 **Make the fault visible.**
 
-A fleet tablet restarts mid-shift. An Android app loses work after a disconnect. A handset rings, but its screen stays dark. Bring me the failure your team can’t reproduce. I start with what happened, run a check someone else can repeat, and leave a record that says what changed and what I still can’t confirm.
+I work on Android systems people have to trust at a front desk, in a field survey, or on a repair bench. I turn a failure into a check someone else can repeat, then leave a record of what changed and what still needs checking.
 
-**Start with a case:** [A phone rings. There’s nothing to tap.](./BENCH-RECORD.md) The answer controls never appear. The symptom is clear; the cause isn’t. See the first check I’d leave for the next technician.
+### Hire me for one job
 
-### Start where you need to
+- **Put a tablet to work.** Reception, queue and room displays, or a managed kiosk. [Try the stale screen test](./STALE-SCREEN-TEST.md).
+- **Make a WhatsApp request survive a shift change.** Give the next operator a clear owner, a confirmed status, and a record of what the customer was told. [Try the dispatch handoff test](./ANSWERED-CHAT-TEST.md).
+- **Check the failure before you roll out or reset.** Test an Android workflow through a disconnect and restart, or diagnose a handset that rings with no answer controls. [Rehearse a field failure](./FIELD-READINESS.md) · [Read a sample bench handoff](./BENCH-RECORD.md).
 
-| For clients | For engineering teams | For Silicon Oath partners |
-| --- | --- | --- |
-| [Pick a job and see what comes back](./WORK-WITH-ME.md). Start with one device or workflow. | [Review the runnable evidence](./FIELDNOTES.md#pick-a-claim-to-check). Design choices, pinned source, passing runs, and where the proof stops. | [Try the signed-record verifier](https://danielkilonzi.github.io/silicon-oath/#verify) or [scope a five-handset pilot](https://danielkilonzi.github.io/silicon-oath/#pilot). |
+**[See all five starting jobs and the full service catalog →](./WORK-WITH-ME.md#start-with-the-job-your-team-owns)**
+
+**Review my engineering:** [Run the portfolio examples](./FIELDNOTES.md#pick-a-claim-to-check). Each case links to source, tests, and what the result doesn’t prove.
+
+**Work with Silicon Oath:** [Verify a signed sample](https://danielkilonzi.github.io/silicon-oath/#verify) or [scope a five-handset pilot](https://danielkilonzi.github.io/silicon-oath/#pilot). This is separate from my independent services.
 
 [Hire Daniel](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#dkk-job-desk) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder profile](https://danielkilonzi.github.io/silicon-oath/#founder) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
