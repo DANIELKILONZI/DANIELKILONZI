@@ -4,18 +4,20 @@
 
 A handoff should let the next person decide what to do without turning a symptom into a diagnosis. I use this format to put the observation, the limit, and the next decision on one page.
 
-## Example 01 · The phone rings. The screen stays dark.
+## Example 01 · It rings. There’s nothing to tap.
 
 *Illustrative example. No client, handset, or repair outcome is represented.*
 
+You hear the ringtone from the handset on the bench. You pick it up. The screen is still dark: no caller card, no answer or decline controls. The person calling eventually hangs up. If the ticket only says “phone rings,” the next technician might assume you answered. If it says “screen dead,” they might order a part. Neither belongs in the record yet.
+
 | | What the next person needs to know |
 | --- | --- |
-| **Decision** | Should the handset go back into stock, go to a repair bench, or be held for more evidence? |
-| **Observed** | The handset rang when called. The display stayed dark during that observation. |
-| **Not established** | The cause of the dark display. Ringing does not rule out a display, connector, power, or initialization fault. No conclusion about those components was recorded. |
-| **Changed** | Nothing in this example. No reset, firmware change, or parts swap. |
-| **Next action** | Hold it for targeted display diagnosis. Do not mark the screen as passed or order a replacement on the ringing observation alone. |
-| **Who owns it** | The receiving technician decides which non-destructive check is appropriate and records the result before changing the disposition. |
+| **Decision** | Can the handset be handed back as able to receive calls, or does it need further diagnosis? |
+| **Observed** | An incoming call made the handset ring. The screen stayed dark during the call. No incoming-call interface or answer control appeared, so the call could not be answered from the screen in this check. |
+| **Not established** | Whether the display can wake outside the call, whether the incoming-call screen was generated, or whether the cause is in the display path or the call interface. Touch input and call audio were not tested. |
+| **Changed** | Nothing. No reset, firmware change, or parts swap. |
+| **Next check** | On the authorized handset, check whether the screen wakes normally outside a call. If it does, compare one incoming test call while locked with one while the screen is already awake. If it stays dark outside the call too, check the display path before blaming the dialer. |
+| **Disposition** | **Hold: incoming call rings; answering from the screen is unverified.** Record the next result before clearing the handset or quoting a replacement screen. |
 
 The same structure works for an Android release or a kiosk setup. For a field app, “interview still queued after reconnect” is the observation. “Upload failed” is a conclusion that needs another check. The record should give the developer enough to repeat what happened.
 
