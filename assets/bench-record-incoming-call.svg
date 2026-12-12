@@ -1,26 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" role="img" aria-labelledby="t d">
-<title id="t">Bench Record 01: It rings. There’s nothing to tap.</title><desc id="d">An illustrative dark handset rings without displaying controls. First check whether it wakes between calls. If it wakes, compare incoming calls on the locked and already awake screen. If it stays dark, route for a display-path check. Hold until answering is verified.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#162c25"/><stop offset="1" stop-color="#101918"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#9bb5a8" stroke-opacity=".11"/></pattern><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#101515"/><stop offset=".5" stop-color="#070b0a"/><stop offset="1" stop-color="#111a17"/></linearGradient></defs>
-<rect width="1100" height="660" rx="23" fill="#10201c"/>
-<rect x="1" y="1" width="1098" height="658" rx="22" fill="url(#bg)" stroke="#536f60" stroke-width="2"/>
-<path d="M44 74H1056M44 579H1056" stroke="#5c7468"/><path d="M44 74h120m772 505h120" stroke="#e6ad79" stroke-width="3"/>
-<g font-family="monospace" font-size="18" letter-spacing="1.8" fill="#d2dfd5"><text x="44" y="52">DANIEL KILONZI KIMEU / BENCH RECORD 01</text><text x="1056" y="52" text-anchor="end" fill="#e6ad79">ILLUSTRATIVE CASE</text></g>
-<text x="44" y="131" font-family="Georgia,serif" font-size="48" fill="#f8f2e9" letter-spacing="-1">It rings. There’s nothing to tap.</text>
-<rect x="44" y="162" width="331" height="392" rx="15" fill="url(#grid)" stroke="#506b61"/>
-<rect x="127" y="196" width="162" height="269" rx="25" fill="#1d2a26" stroke="#91a59a" stroke-width="3"/>
-<rect x="135" y="204" width="146" height="253" rx="19" fill="url(#glass)" stroke="#30413a" stroke-width="1.5"/>
-<path d="M189 218h38" stroke="#536b60" stroke-width="4" stroke-linecap="round"/>
-<path d="M298 268q21 22 0 44m15-59q35 37 0 74m15-89q49 52 0 104" fill="none" stroke="#e6ad79" stroke-width="3" stroke-linecap="round"/>
-<g font-family="monospace" font-size="17" letter-spacing="1"><text x="65" y="502" fill="#e6ad79">RINGTONE HEARD</text><text x="65" y="529" fill="#e7efe9">NO ANSWER CONTROLS</text></g>
-<rect x="407" y="162" width="649" height="105" rx="11" fill="#20392e" stroke="#7e9a81"/>
-<g font-family="monospace" font-size="17" fill="#d7f196" letter-spacing="1.7"><text x="433" y="195">FIRST CHECK</text></g>
-<text x="433" y="236" font-family="Georgia,serif" font-size="30" fill="#f5f6ec">Does the screen wake between calls?</text>
-<path d="M731 267v35H563v25m168-25h169v25" fill="none" stroke="#a6b9ac" stroke-width="2"/>
-<rect x="407" y="327" width="313" height="184" rx="10" fill="#1a3129" stroke="#71917d"/><rect x="743" y="327" width="313" height="184" rx="10" fill="#1a2824" stroke="#907460"/>
-<g font-family="monospace" font-size="17" letter-spacing="1.5"><text x="430" y="369" fill="#d7f196">WAKES BETWEEN CALLS</text><text x="766" y="369" fill="#e6ad79">STAYS DARK</text></g>
-<g font-family="sans-serif" font-size="21" fill="#e5efe7">
-<text x="430" y="407"><tspan x="430">Compare one incoming call</tspan><tspan x="430" dy="30">with the phone locked and</tspan><tspan x="430" dy="30">one with it already awake.</tspan></text>
-<text x="766" y="407"><tspan x="766">Check the display path.</tspan><tspan x="766" dy="30">Don’t assume the dialer</tspan><tspan x="766" dy="30">or screen assembly failed.</tspan></text></g>
-<text x="408" y="547" font-family="sans-serif" fill="#c8dbce" font-size="19">Both are diagnostic paths. Neither is a conclusion.</text>
-<g font-family="monospace" font-size="17" letter-spacing="1.05"><text x="44" y="619" fill="#e6ad79">HOLD / ANSWERING FROM THE SCREEN UNVERIFIED</text><text x="1056" y="619" text-anchor="end" fill="#cedbd3">NO RESET OR PART SWAP</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-labelledby="title description">
+<title id="title">Bench Record 01: It rings. There’s nothing to tap.</title>
+<desc id="description">Illustrative handoff. A ringtone is heard, but no answer controls appear. Check whether the screen wakes between calls. If it does, compare a locked call with an awake call. If not, check the display path. Hold until answering is verified.</desc>
+<defs>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d49260" opacity=".16"/></pattern>
+ <linearGradient id="paper" y2="100%" x2="100%"><stop stop-color="#f8f0e5"/><stop offset="1" stop-color="#efdfcb"/></linearGradient>
+ <linearGradient id="glass" x2="100%" y2="100%"><stop stop-color="#34261f"/><stop offset=".7" stop-color="#120d0c"/></linearGradient>
+</defs>
+<rect width="1200" height="740" rx="20" fill="#201713"/>
+<rect x="17" y="17" width="1166" height="706" rx="10" fill="url(#paper)"/>
+<path d="M55 86h1090" stroke="#9a694d"/>
+<path d="M55 86h138" stroke="#661f26" stroke-width="3"/>
+<g font-family="monospace" font-size="18" letter-spacing="1.65" fill="#633d2b">
+ <text x="55" y="64">DANIEL KILONZI KIMEU</text>
+ <text x="1145" y="64" text-anchor="end">BENCH RECORD / 01</text>
+</g>
+<text x="55" y="162" font-family="Georgia,serif" font-size="58" letter-spacing="-1.8" fill="#201713">It rings. There’s nothing to tap.</text>
+<text x="57" y="200" font-family="sans-serif" font-size="21" fill="#633d2b">The handset rings. No answer control appears.</text>
+<rect x="55" y="232" width="368" height="380" rx="12" fill="#201713"/>
+<rect x="66" y="243" width="346" height="358" rx="6" fill="url(#grid)" stroke="#855b42"/>
+<g fill="none" stroke="#d49260" opacity=".7"><path d="M82 263h19m-19 0v19m311-19h-19m19 0v19m-311 299h19m-19 0v-19m311 19h-19m19 0v-19"/></g>
+<rect x="157" y="280" width="134" height="239" rx="21" fill="#35241c" stroke="#d49260" stroke-width="2"/>
+<rect x="163" y="287" width="122" height="225" rx="16" fill="url(#glass)" stroke="#80573f"/>
+<path d="M209 298h30" stroke="#a77758" stroke-width="3" stroke-linecap="round"/>
+<g fill="none" stroke="#f0b685" stroke-width="2.6" stroke-linecap="round"><path d="M306 357q20 20 0 40m15-54q33 34 0 68m15-82q46 48 0 96"/></g>
+<g font-family="monospace" font-size="16" letter-spacing="1" fill="#f3e8d8"><text x="89" y="557">01 / RINGTONE HEARD</text><text x="89" y="581">02 / SCREEN STAYED DARK</text></g>
+<g fill="#201713">
+ <text x="461" y="260" fill="#661f26" font-family="monospace" font-size="17" letter-spacing="1.5">FIRST CHECK</text>
+ <text x="461" y="308" font-family="Georgia,serif" font-size="37">Does it wake between calls?</text>
+</g>
+<path d="M794 329v35M620 383v-19h351v19" fill="none" stroke="#633d2b" stroke-width="1.5"/>
+<circle cx="794" cy="329" r="4" fill="#661f26"/>
+<rect x="461" y="391" width="318" height="144" rx="5" fill="#fbf3e8" stroke="#ac795a"/>
+<rect x="797" y="391" width="348" height="144" rx="5" fill="#fbf3e8" stroke="#ac795a"/>
+<g font-family="monospace" font-size="17" letter-spacing="1" fill="#661f26"><text x="478" y="424">A / WAKES</text><text x="814" y="424">B / STAYS DARK</text></g>
+<g font-family="sans-serif" font-size="20" fill="#201713">
+ <text x="478" y="462"><tspan x="478">Compare an incoming call</tspan><tspan x="478" dy="27">while locked and while awake.</tspan></text>
+ <text x="814" y="462"><tspan x="814">Check the display path before</tspan><tspan x="814" dy="27">quoting a screen replacement.</tspan></text>
+</g>
+<text x="461" y="583" font-family="sans-serif" font-size="21" fill="#633d2b">Cause not established. No reset or part swap.</text>
+<rect x="55" y="637" width="1090" height="48" rx="4" fill="#661f26"/>
+<g font-family="monospace" font-size="17" letter-spacing="1.05" fill="#fff0e2"><text x="72" y="667">HOLD / ANSWERING UNVERIFIED</text><text x="1126" y="667" text-anchor="end">ILLUSTRATIVE CASE</text></g>
 </svg>
