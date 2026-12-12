@@ -6,10 +6,16 @@ A device rings, but its display stays dark. Two peers keep writing while they ca
 
 Each entry links to the exact public revision and the run that tested it. No production access or customer records are required.
 
-- [01 · Evidence must survive the handoff](#01--evidence-must-survive-the-handoff)
-- [02 · Losing contact shouldn’t lose the work](#02--losing-contact-shouldnt-lose-the-work)
-- [03 · You should be able to read the wire](#03--you-should-be-able-to-read-the-wire)
-- [04 · A flag should give an analyst somewhere to start](#04--a-flag-should-give-an-analyst-somewhere-to-start)
+## Pick a claim to check
+
+| If you're assessing… | Start here | What you should see | Where it stops |
+| --- | --- | --- | --- |
+| Record integrity | [01 · Evidence survives the handoff](#01--evidence-must-survive-the-handoff) | The original sample verifies. Changing one line invalidates it. | Synthetic record and demonstration key, not inspection accuracy or device identity. |
+| Offline recovery | [02 · Lost connection, retained work](#02--losing-contact-shouldnt-lose-the-work) | After rejoin, two missing message bodies travel in total. A repeat run sends none. | Simulated link failure, not a physical radio or throughput test. |
+| Cross-language interoperability | [03 · Read the wire](#03--you-should-be-able-to-read-the-wire) | Python and JavaScript produce identical bytes on three fixed vectors and decode each other's output. | Three vectors, not coverage across all types and implementations. |
+| Reviewable risk signals | [04 · Give the analyst a starting point](#04--a-flag-should-give-an-analyst-somewhere-to-start) | One synthetic case shows the reason for review and related accounts. | A workflow check, not a fraud finding or an accuracy estimate. |
+
+[See the illustrated Bench Record](./BENCH-RECORD.md) for how I distinguish a finding from the next decision in a customer handoff.
 
 ## 01 · Evidence must survive the handoff
 
