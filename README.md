@@ -18,6 +18,10 @@ A fleet tablet restarts mid-shift. An Android app loses work after a disconnect.
 
 [Founder profile](https://danielkilonzi.github.io/silicon-oath/#founder) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
+## What the seal stands for
+
+**A steady hand. A faithful record.** I use the Silicon Oath seal where the record matters: a device changes hands, someone has to act on a finding, and the next person needs to know what was checked. The [Covenant’s seventh article](https://danielkilonzi.github.io/silicon-oath/#article-7) is the rule I want the work to live by: record what you observed and what you changed, and leave unknowns visible.
+
 ## Engineering review: start with the failure
 
 | Area | What you can check | Evidence |
