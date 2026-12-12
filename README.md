@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="./assets/daniel-workbench.svg" width="100%" alt="Daniel Kilonzi Kimeu. Find the fault. Make it repeatable. Android diagnostics, device setup and real-device QA.">
+  <img src="./assets/daniel-workbench.svg" width="100%" alt="Daniel Kilonzi Kimeu. Make the fault visible. Android diagnostics, device setup and real-device QA.">
 </p>
 
 # Daniel Kilonzi Kimeu
 
 **Independent Android Systems Engineer · Founder, Silicon Oath · Kenya**
 
-**Bring me the failure you can't reproduce.**
+**Make the fault visible.**
 
-A fleet tablet restarts mid-shift. An Android app loses work after a disconnect. A handset rings, but its screen stays dark. I work from the symptom to a test someone else can repeat, then document what I changed and what I still can't confirm.
+A fleet tablet restarts mid-shift. An Android app loses work after a disconnect. A handset rings, but its screen stays dark. Bring me the failure your team can’t reproduce. I start with what happened, run a check someone else can repeat, and leave a record that says what changed and what I still can’t confirm.
+
+**Start with a case:** [A phone rings. There’s nothing to tap.](./BENCH-RECORD.md) The answer controls never appear. The symptom is clear; the cause isn’t. See the first check I’d leave for the next technician.
 
 ### Start where you need to
 
 | For clients | For engineering teams | For Silicon Oath partners |
 | --- | --- | --- |
 | [Pick a job and see what comes back](./WORK-WITH-ME.md). Start with one device or workflow. | [Review the runnable evidence](./FIELDNOTES.md#pick-a-claim-to-check). Design choices, pinned source, passing runs, and where the proof stops. | [Try the signed-record verifier](https://danielkilonzi.github.io/silicon-oath/#verify) or [scope a five-handset pilot](https://danielkilonzi.github.io/silicon-oath/#pilot). |
-
-**One case to start:** [A phone rings. There’s nothing to tap.](./BENCH-RECORD.md) The answer controls never appear. See what goes on hold, what we still don't know, and the first check the next technician can repeat.
 
 [Hire Daniel](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#dkk-job-desk) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder profile](https://danielkilonzi.github.io/silicon-oath/#founder) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
