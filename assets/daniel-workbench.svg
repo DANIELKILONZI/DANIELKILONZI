@@ -1,26 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
 <title id="title">Daniel Kilonzi Kimeu | Android systems engineering</title>
 <desc id="desc">A dark engineering drawing. A dashed path changes into a measured signal, illustrating Daniel's progression from symptom to repeatable test to handoff.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#122923"/><stop offset="1" stop-color="#0b1a19"/></linearGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#90b5a3" stroke-opacity=".14" fill="none"/></pattern>
+ <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#30211b"/><stop offset="1" stop-color="#17110e"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#aa8068" stroke-opacity=".14" fill="none"/></pattern>
 </defs>
-<rect width="1200" height="390" rx="22" fill="#0d201d"/>
-<rect x="1" y="1" width="1198" height="388" rx="21" fill="url(#bg)" stroke="#39574d" stroke-width="2"/>
-<path d="M42 73H1158M42 329H1158" stroke="#547166"/>
-<path d="M42 73h94M1064 329h94" stroke="#ccee8d" stroke-width="3"/>
-<g fill="#bdd0c7" font-family="monospace" font-size="17" letter-spacing="2"><text x="42" y="52">DANIEL KILONZI KIMEU</text><text x="1158" y="52" text-anchor="end">WORKBENCH / 01</text></g>
-<g fill="#f5f6e9" font-family="Georgia,serif" font-weight="500" letter-spacing="-2">
- <text x="42" y="170" font-size="70">Find the fault.</text>
- <text x="42" y="245" font-size="70" fill="#d9f59a">Make it repeatable.</text>
+<rect width="1200" height="390" rx="22" fill="#201713"/>
+<rect x="1" y="1" width="1198" height="388" rx="21" fill="url(#bg)" stroke="#68402d" stroke-width="2"/>
+<path d="M42 73H1158M42 329H1158" stroke="#876147"/>
+<path d="M42 73h94M1064 329h94" stroke="#d49260" stroke-width="3"/>
+<g fill="#dfcbba" font-family="monospace" font-size="17" letter-spacing="2"><text x="42" y="52">DANIEL KILONZI KIMEU</text><text x="1158" y="52" text-anchor="end">FIELD RECORD / 01</text></g>
+<g fill="#f3e8d8" font-family="Georgia,serif" font-weight="500" letter-spacing="-2">
+ <text x="42" y="170" font-size="70">Make the fault</text>
+ <text x="42" y="245" font-size="70" fill="#f0b685">visible.</text>
 </g>
-<text x="46" y="293" fill="#cfddd3" font-family="system-ui,sans-serif" font-size="22">Android diagnostics, device setup &amp; real-device QA</text>
-<rect x="754" y="101" width="404" height="202" rx="8" fill="#101d1c" stroke="#547166"/>
+<text x="46" y="293" fill="#ead8c7" font-family="system-ui,sans-serif" font-size="22">Android diagnostics, device setup &amp; real-device QA</text>
+<path d="M738 101v202" stroke="#661f26" stroke-width="5"/>
+<rect x="754" y="101" width="404" height="202" rx="8" fill="#221813" stroke="#876147"/>
 <rect x="755" y="102" width="402" height="200" rx="7" fill="url(#grid)"/>
-<g fill="none" stroke="#8aa79b" stroke-opacity=".55"><path d="M784 152H1128M784 190H1128M784 228H1128"/><path d="M846 142v102m137-102v102"/></g>
-<path d="M784 213h19l12-34 16 45 15-21h22l19-12h25" stroke="#a5bdb4" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
-<path d="M912 191h42l18-40h42l14 40h100" stroke="#daf795" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<g fill="#101d1c" stroke="#daf795" stroke-width="2.5"><circle cx="912" cy="191" r="5"/><circle cx="1014" cy="151" r="5"/><circle cx="1128" cy="191" r="5"/></g>
-<g font-family="monospace" fill="#bdd0c7" font-size="15" letter-spacing="1"><text x="784" y="128">ILLUSTRATIVE SIGNAL</text><text x="784" y="270">01 SYMPTOM</text><text x="910" y="270" fill="#daf795">02 TEST</text><text x="1015" y="270" fill="#daf795">03 HANDOFF</text></g>
-<g font-family="monospace" fill="#bdd0c7" font-size="16" letter-spacing="1.3"><text x="42" y="359">INDEPENDENT ENGINEERING</text><text x="1158" y="359" text-anchor="end">KENYA</text></g>
+<g fill="none" stroke="#aa8068" stroke-opacity=".55"><path d="M784 152H1128M784 190H1128M784 228H1128"/><path d="M846 142v102m137-102v102"/></g>
+<path d="M784 213h19l12-34 16 45 15-21h22l19-12h25" stroke="#c6a68e" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+<path d="M912 191h42l18-40h42l14 40h100" stroke="#f0b685" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g fill="#221813" stroke="#f0b685" stroke-width="2.5"><circle cx="912" cy="191" r="5"/><circle cx="1014" cy="151" r="5"/><circle cx="1128" cy="191" r="5"/></g>
+<g font-family="monospace" fill="#dfcbba" font-size="15" letter-spacing="1"><text x="784" y="128">ILLUSTRATIVE SIGNAL</text><text x="784" y="270">01 SYMPTOM</text><text x="910" y="270" fill="#f0b685">02 TEST</text><text x="1015" y="270" fill="#f0b685">03 HANDOFF</text></g>
+<g font-family="monospace" fill="#dfcbba" font-size="16" letter-spacing="1.3"><text x="42" y="359">OBSERVE / TEST / HAND OFF</text><text x="1158" y="359" text-anchor="end">KENYA</text></g>
 </svg>
