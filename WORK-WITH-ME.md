@@ -9,7 +9,7 @@ Tell me what the device should do, what it actually does, and what must stay unt
 ### Operations and IT · Put one tablet to work
 For a reception desk, queue, meeting room or staff station. Bring a compatible tablet model, the one screen it needs to show and the person who will update it. Agree what staff should see after a restart or when the connection drops.
 
-[Try a room-panel failure simulation](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#tt-failure-test) · [Scope one screen](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen)
+[Run the stale screen test](./STALE-SCREEN-TEST.md) · [Try a room-panel failure simulation](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#tt-failure-test) · [Scope one screen](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen)
 
 ### Product and field teams · Rehearse one failure before launch
 For an Android release or a survey going into the field. Bring one workflow, a target device and a result a supervisor or developer can check. For offline surveys, that might be one dummy interview arriving once after a disconnect and restart.
