@@ -4,15 +4,17 @@
 
 # Daniel Kilonzi Kimeu
 
-**Founder & Systems Architect, Silicon Oath · Kenya**
+**Independent Android Systems Engineer · Founder, Silicon Oath · Kenya**
 
-I build for two failure modes: the network drops, or the next team gets a record they can’t verify. My work spans **application security, offline infrastructure, and protocol engineering**.
+**Bring me the failure you can't reproduce.**
 
-| If you're here to… | Start with… |
+A fleet tablet restarts mid-shift. An Android app loses work after a disconnect. A handset rings, but its screen stays dark. I work from the symptom to a test someone else can repeat, then document what I changed and what I still can't confirm.
+
+| If you're here to… | Start here |
 | --- | --- |
-| See what I built | [Change one finding in a signed inspection](https://danielkilonzi.github.io/silicon-oath/#verify). The public sample verifies in your browser. |
-| Review how I engineer | [Read the Engineering Fieldbook](./FIELDNOTES.md). Four systems, with runnable tests, pinned source, and what each result does not prove. |
-| Try Silicon Oath in your workflow | [Propose a paid pilot](https://danielkilonzi.github.io/silicon-oath/#pilot): one returns, repair, or claims decision, five authorized test phones, and a comparison against your current process. |
+| **Hire me for a device or workflow** | [Scope one job](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#dkk-job-desk). Start with one screen, one recurring fault, or one Android workflow. |
+| **Review me for an engineering role** | [Open my Engineering Fieldbook](./FIELDNOTES.md). Four systems with runnable examples, pinned source, and the limits of each result. |
+| **Evaluate Silicon Oath for your team** | [Change one finding in a signed inspection](https://danielkilonzi.github.io/silicon-oath/#verify), then [see the five-handset pilot scope](https://danielkilonzi.github.io/silicon-oath/#pilot). The sample is synthetic; the signature check is real. |
 
 [Founder profile](https://danielkilonzi.github.io/silicon-oath/#founder) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
