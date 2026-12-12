@@ -12,7 +12,7 @@ A fleet tablet restarts mid-shift. An Android app loses work after a disconnect.
 
 | If you're here to… | Start here |
 | --- | --- |
-| **Hire me for a device or workflow** | [Scope one job](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#dkk-job-desk). Start with one screen, one recurring fault, or one Android workflow. |
+| **Hire me for a device or workflow** | [Scope one job](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#dkk-job-desk). [See eight jobs you can hand me and what you get back](./WORK-WITH-ME.md). |
 | **Review me for an engineering role** | [Open my Engineering Fieldbook](./FIELDNOTES.md). Four systems with runnable examples, pinned source, and the limits of each result. |
 | **Evaluate Silicon Oath for your team** | [Change one finding in a signed inspection](https://danielkilonzi.github.io/silicon-oath/#verify), then [see the five-handset pilot scope](https://danielkilonzi.github.io/silicon-oath/#pilot). The sample is synthetic; the signature check is real. |
 
