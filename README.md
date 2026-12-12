@@ -10,13 +10,15 @@
 
 A fleet tablet restarts mid-shift. An Android app loses work after a disconnect. A handset rings, but its screen stays dark. I work from the symptom to a test someone else can repeat, then document what I changed and what I still can't confirm.
 
-| If you're here to… | Start here |
-| --- | --- |
-| **Hire me for a device or workflow** | [Scope one job](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#dkk-job-desk). [See eight jobs you can hand me and what you get back](./WORK-WITH-ME.md). |
-| **Review me for an engineering role** | [Open my Engineering Fieldbook](./FIELDNOTES.md). Four systems with runnable examples, pinned source, and the limits of each result. |
-| **Evaluate Silicon Oath for your team** | [Change one finding in a signed inspection](https://danielkilonzi.github.io/silicon-oath/#verify), then [see the five-handset pilot scope](https://danielkilonzi.github.io/silicon-oath/#pilot). The sample is synthetic; the signature check is real. |
+### Start where you need to
 
-[Founder profile](https://danielkilonzi.github.io/silicon-oath/#founder) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
+| For clients | For engineering teams | For Silicon Oath partners |
+| --- | --- | --- |
+| [Pick a job and see what comes back](./WORK-WITH-ME.md). Start with one device or workflow. | [Review the runnable evidence](./FIELDNOTES.md#pick-a-claim-to-check). Design choices, pinned source, passing runs, and where the proof stops. | [Try the signed-record verifier](https://danielkilonzi.github.io/silicon-oath/#verify) or [scope a five-handset pilot](https://danielkilonzi.github.io/silicon-oath/#pilot). |
+
+**One case to start:** [A phone rings. There’s nothing to tap.](./BENCH-RECORD.md) The answer controls never appear. See what goes on hold, what we still don't know, and the first check the next technician can repeat.
+
+[Hire Daniel](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#dkk-job-desk) · [LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) · [Founder profile](https://danielkilonzi.github.io/silicon-oath/#founder) · [Founder essay](https://medium.com/@dnlkilonzi/the-machine-is-the-missing-witness-50430eec36c2) · [Hack The Box](https://app.hackthebox.com/public/users/2066822) · [ORCID](https://orcid.org/0009-0004-0277-674X)
 
 ## What the seal stands for
 
