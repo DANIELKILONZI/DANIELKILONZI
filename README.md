@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/silicon-oath-covenant.svg" width="100%" alt="Daniel Kimeu, Silicon Oath. Covenant Article VII: Let the record speak the truth.">
+  <img src="./assets/daniel-workbench.svg" width="100%" alt="Daniel Kilonzi Kimeu. Find the fault. Make it repeatable. Android diagnostics, device setup and real-device QA.">
 </p>
 
 # Daniel Kilonzi Kimeu
