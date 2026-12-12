@@ -8,6 +8,8 @@ A handoff should let the next person decide what to do without turning a symptom
 
 *Illustrative example. No client, handset, or repair outcome is represented.*
 
+![Bench Record 01: The phone rings but shows no answer controls. First check if the screen wakes between calls. If it does, compare locked and awake calls. If it stays dark, check the display path.](./assets/bench-record-incoming-call.svg)
+
 You hear the ringtone from the handset on the bench. You pick it up. The screen is still dark: no caller card, no answer or decline controls. The person calling eventually hangs up. If the ticket only says “phone rings,” the next technician might assume you answered. If it says “screen dead,” they might order a part. Neither belongs in the record yet.
 
 | | What the next person needs to know |
