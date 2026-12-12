@@ -25,19 +25,21 @@ The same structure works for an Android release or a kiosk setup. For a field ap
 
 ## Blank handoff
 
-Copy this into a ticket or job note. Keep identifiers and sensitive data out of the public version.
+Copy this into a ticket or job note. Use an approved job reference. Keep PINs, account secrets, personal files and device identifiers out of any shared example.
 
 ```text
-JOB / TEST REFERENCE:
-DECISION THE NEXT PERSON HAS TO MAKE:
-AUTHORIZED SCOPE:
-EXPECTED BEHAVIOR:
-OBSERVED BEHAVIOR:
-TEST CONDITIONS / STEPS TO REPEAT:
-NOT CHECKED OR NOT ESTABLISHED:
-CHANGED OR LEFT UNTOUCHED:
-NEXT ACTION AND OWNER:
+JOB REFERENCE:
+DATE / TIME ZONE:
+
+01 / DECISION AND AUTHORIZED SCOPE:
+02 / TEST AND OBSERVATION (conditions, expected, observed):
+03 / STILL UNKNOWN (blocked checks and unproven causes):
+04 / CHANGED OR LEFT UNTOUCHED:
+05 / NEXT CHECK AND OWNER:
+06 / DISPOSITION (proceed, hold, or refer; what would change it):
 ```
+
+Before closing the ticket, check that the receiving person can tell **what to do next** and **why** without asking you to repeat the whole inspection.
 
 **A steady hand. A faithful record.** That is the [Covenant behind Silicon Oath](https://danielkilonzi.github.io/silicon-oath/#article-7). This sample is a plain-language handoff, not a digitally signed record. The separate [Silicon Oath verifier](https://danielkilonzi.github.io/silicon-oath/#verify) shows how a signature can verify whether a sample record changed, not whether an observation was correct.
 
