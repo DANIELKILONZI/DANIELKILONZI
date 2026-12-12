@@ -17,6 +17,8 @@ Tell me what the device should do, what it actually does, and what must stay unt
 | **A customer message gets answered but the job disappears.** | [Map one WhatsApp Business request](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-automation). Agree who owns it and when a person takes over. | A tested intake and handoff flow for that request type. |
 | **The current Android build doesn't fit the job.** | [Check compatibility before changing the OS](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-firmware). Scope a supported recovery, custom OS, or privacy workspace on an authorized device. | A record of what changed or why the device should be left as is. |
 
+**Running a survey or field study?** [Start with the one-phone readiness rehearsal](./FIELD-READINESS.md). It checks what the interviewer sees offline and what the supervisor receives after reconnecting.
+
 ## See how I work before you contact me
 
 - **[Try the Wi-Fi failure rehearsal](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#tt-failure-test).** An interactive concept shows how a room panel can stop saying “Available” when it no longer knows. This is a simulation, not a client installation.
