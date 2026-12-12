@@ -21,6 +21,7 @@ Tell me what the device should do, what it actually does, and what must stay unt
 
 ## See how I work before you contact me
 
+- **[See a sample Bench Record](./BENCH-RECORD.md).** See what I'd hand back after a diagnosis: what I observed, what stayed unknown, and the next decision. Copy the blank template into your own ticket.
 - **[Try the Wi-Fi failure rehearsal](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#tt-failure-test).** An interactive concept shows how a room panel can stop saying “Available” when it no longer knows. This is a simulation, not a client installation.
 - **[Read the Engineering Fieldbook](./FIELDNOTES.md).** Runnable examples, source, and the limits of each result.
 - **[Check a signed Silicon Oath sample](https://danielkilonzi.github.io/silicon-oath/#verify).** The record is synthetic; the signature check is real. Silicon Oath partner pilots are separate from the independent services above.
