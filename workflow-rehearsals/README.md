@@ -1,0 +1,23 @@
+# Workflow Rehearsals
+
+**Break the workflow on purpose. Then watch what it refuses to do.**
+
+Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
+
+| Rehearsal | Break it | What you should see |
+|---|---|---|
+| [The Missing Chair](01-the-missing-chair.n8n.json) | One model voice goes missing in the tested failure fixture. The judge still recommends proceeding. | The workflow returns **HOLD**. With two missing voices it doesn't call the judge. |
+| [The False All-Clear](02-the-false-all-clear.n8n.json) | A mock model proposes **P4** for a confirmed production outage. | The rules keep it at **P1**. The drill runs 13 fixtures without paging anyone or opening tickets. |
+
+## Try each one
+
+**The Missing Chair:** import the JSON, keep the chat private and type `/demo` in editor chat to see a scripted verdict without Gemini. The demo command itself is not a failure injector. To switch outcomes right away, download [the interactive replay](The-Missing-Chair.html) and open it in a browser. To debate your own decision, bind the same Gemini `x-goog-api-key` Header Auth credential in the three HTTP nodes. A full run makes up to seven requests. Use nonconfidential input and check your own quota. Do not make the chat public.
+
+**The False All-Clear:** import the JSON and click **Execute workflow**. Open **Run 13 Triage Fixtures** to see the classifications. No credentials or provider are needed. This is a routing-policy rehearsal, not a production service or monitoring system.
+
+## What the checks proved
+
+- The debate logic was exercised on n8n Server CLI **2.50.9**, with synthetic chat input and a stubbed Gemini endpoint. Server-side barriers verified that requests overlapped. Full panel: **3 openings / 3 rebuttals / 1 judge**. One rate limit: **3 / 2 / 1**, with the **PROCEED** result suppressed. Two rate limits: **3 / 0 / 0**. No live provider or browser chat was tested.
+- The incident classifier passes all **13** embedded cases. The model can supply a bounded diagnostic hypothesis, but deterministic rules own the severity and intended routing. Nothing is sent to external services.
+
+**Inspect and import:** open a JSON file in this folder, download its raw bytes, and use **Import from File** in n8n. Don't paste API keys into node fields. These exports do not activate schedules or publish to public chat.
