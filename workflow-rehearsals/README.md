@@ -24,6 +24,10 @@ Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The exampl
 
 **Inspect and import:** open a JSON file in this folder, download its raw bytes, and use **Import from File** in n8n. Don't paste API keys into node fields. These exports do not activate schedules or publish to public chat.
 
+## Take the field test
+
+[Before you click Retry](./RETRY-OR-HOLD.md) gives you three dummy cases to run: the job never arrived, it finished and lost its reply, or you can’t tell what happened. Use the answer grid to decide whether to retry, recover the result, or hold.
+
 ## Bring one workflow you wouldn’t run twice
 
 **For operations teams:** Pick a step that sends, writes or creates something. Tell me what you’d need to see after a timeout before you’d let it run again. We can rehearse the failure on dummy inputs first and agree when to retry, hold or investigate.
