@@ -1,0 +1,67 @@
+{
+  "name": "One Order, Two Kitchen Tickets",
+  "nodes": [
+    {
+      "id": "518e0d54-524b-40c0-aaca-0b04af570823",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "c635855e-676e-4619-bf33-b24cacc5547c",
+      "name": "Run 5 POS Reliability Checks",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        200
+      ],
+      "parameters": {
+        "jsCode": "const results = [];\n\"use strict\";\n\n// A local simulation, not a POS integration. No requests, credentials, or writes\n// outside this process. The list below represents durable kitchen tickets.\nconst order = Object.freeze({ key: \"demo:shop-01:order-018\", lines: [{ sku: \"rice\", qty: 1 }] });\n\nfunction makeBarrier(parties) {\n  let waiting = 0, release;\n  const done = new Promise(resolve => { release = resolve; });\n  return async () => { if (++waiting === parties) release(); await done; };\n}\n\nfunction mockPOS() {\n  const tickets = [], byKey = new Map();\n  const fingerprint = o => JSON.stringify(o.lines);\n  return {\n    get tickets() { return tickets.slice(); },\n    lookup(key) { return byKey.get(key); },\n    createWithoutUniqueness(o) {\n      const entry = { key: o.key, id: \"T-\" + (tickets.length + 1), fingerprint: fingerprint(o) };\n      tickets.push(entry); byKey.set(o.key, entry); return entry;\n    },\n    // Synchronous on purpose: represents one atomic destination-side operation.\n    // A real POS has to enforce this at the database or provider boundary.\n    createOnce(o) {\n      const prior = byKey.get(o.key);\n      if (prior) return prior.fingerprint === fingerprint(o)\n        ? { status: \"EXISTING\", id: prior.id }\n        : { status: \"HOLD_PAYLOAD_CHANGED\", id: prior.id };\n      return { status: \"CREATED\", id: this.createWithoutUniqueness(o).id };\n    }\n  };\n}\n\nfunction assert(condition, description) {\n  if (!condition) throw Error(description);\n  results.push({ json: { check: description, status: \"PASS\", simulation: true } });\n}\n\nasync function run() {\n  const legacy = mockPOS(), sameMoment = makeBarrier(2);\n  const lookupThenCreate = async () => {\n    const prior = legacy.lookup(order.key);\n    await sameMoment(); // Both saw the missing row before either tried to create.\n    return prior ?? legacy.createWithoutUniqueness(order);\n  };\n  const unsafe = await Promise.all([lookupThenCreate(), lookupThenCreate()]);\n  assert(legacy.tickets.length === 2 && unsafe[0].id !== unsafe[1].id,\n    \"control: simultaneous lookup-then-create produced two tickets\");\n\n  const safe = mockPOS(), race = makeBarrier(2);\n  const createWithKey = async () => { await race(); return safe.createOnce(order); };\n  const results = await Promise.all([createWithKey(), createWithKey()]);\n  assert(safe.tickets.length === 1 && results[0].id === results[1].id &&\n    results.map(x => x.status).sort().join(\"/\") === \"CREATED/EXISTING\",\n    \"atomic create-or-return gave both attempts the same ticket\");\n\n  const lost = mockPOS();\n  const send = () => { lost.createOnce(order); throw Error(\"SIMULATED_LOST_REPLY\"); };\n  try { send(); } catch (e) { if (e.message !== \"SIMULATED_LOST_REPLY\") throw e; }\n  const recovered = lost.createOnce(order);\n  assert(recovered.status === \"EXISTING\" && recovered.id === lost.tickets[0].id && lost.tickets.length === 1,\n    \"a lost reply recovered the existing ticket without another kitchen send\");\n\n  const changed = lost.createOnce({ key: order.key, lines: [{ sku: \"rice\", qty: 2 }] });\n  assert(changed.status === \"HOLD_PAYLOAD_CHANGED\" && lost.tickets.length === 1,\n    \"the same reference with changed items held for review\");\n\n  // When neither lookup nor destination-side create-once is available, don't dispatch.\n  function onTimeoutWithoutReceipt(lookupAvailable, destinationCanCreateOnce) {\n    return !lookupAvailable && !destinationCanCreateOnce ? \"HOLD_UNKNOWN\" : \"RECONCILE\";\n  }\n  assert(onTimeoutWithoutReceipt(false, false) === \"HOLD_UNKNOWN\" && lost.tickets.length === 1,\n    \"no receipt or safe destination primitive means hold, not a second write\");\n}\n\nawait run();\nreturn results;"
+      }
+    },
+    {
+      "parameters": {
+        "content": "# One Order, Two Kitchen Tickets\n\n**Run:** Keep inactive and click Execute workflow. Open **Run 5 POS Reliability Checks** and read the five output items.\n\nThe first check deliberately produces two mock tickets. That is the expected result of the unsafe control, not a failed workflow.\n\nThe other checks cover an atomic create-or-return, a lost completion reply, changed items under the same order ID, and an unavailable lookup.\n\nSimulation only: no credentials, webhooks, external calls, or real POS. A real destination must enforce uniqueness where it commits the order; kitchen delivery may need its own deduplication.",
+        "width": 510,
+        "height": 330,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -270,
+        -285
+      ],
+      "id": "e786c6e1-ce10-4f4b-beec-c58626942a11",
+      "name": "Start here"
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run 5 POS Reliability Checks",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "none",
+    "saveDataSuccessExecution": "none",
+    "saveExecutionProgress": false,
+    "saveManualExecutions": false,
+    "executionTimeout": 45
+  },
+  "active": false
+}
