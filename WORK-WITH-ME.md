@@ -46,6 +46,12 @@ The phone rings. The screen stays dark. There’s nothing to tap. That’s a fin
 
 **Running a survey or field study?** [Start with the one-phone readiness rehearsal](./FIELD-READINESS.md). It checks what the interviewer sees offline and what the supervisor receives after reconnecting.
 
+### Automation teams · The job finished, but the reply never came back
+
+Bring one n8n workflow and the step you’d hesitate to run twice. I’ll start with a dummy event and look for evidence the action completed before deciding whether to retry. The goal is a repeatable test and a clear handoff for uncertain outcomes.
+
+[Try the public workflow rehearsals](./workflow-rehearsals/README.md) · [Scope one workflow](./workflow-rehearsals/README.md#bring-one-workflow-you-wouldnt-run-twice)
+
 ## See how I work before you contact me
 
 - **[See a sample Bench Record](./BENCH-RECORD.md).** See what I'd hand back after a diagnosis: what I observed, what stayed unknown, and the next decision. Copy the blank template into your own ticket.
