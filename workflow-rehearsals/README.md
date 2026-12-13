@@ -2,7 +2,7 @@
 
 **Break the workflow on purpose. Then watch what it refuses to do.**
 
-Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
+Three importable n8n exhibits from Daniel Kilonzi. Both start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
 
 [Run a rehearsal](#try-each-one) · [Bring your own workflow](#bring-one-workflow-you-wouldnt-run-twice)
 
@@ -11,11 +11,15 @@ Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The exampl
 | [The Missing Chair](01-the-missing-chair.n8n.json) | One model voice goes missing in the tested failure fixture. The judge still recommends proceeding. | The workflow returns **HOLD**. With two missing voices it doesn't call the judge. |
 | [The False All-Clear](02-the-false-all-clear.n8n.json) | A mock model proposes **P4** for a confirmed production outage. | The rules keep it at **P1**. The drill runs 13 fixtures without paging anyone or opening tickets. |
 
+| [One Order, Two Kitchen Tickets](03-one-order-two-kitchen-tickets.n8n.json) | Both workers see the same missing order before either makes a write. | The unsafe control makes two tickets. The atomic create-or-return makes one. |
+
 ## Try each one
 
 **The Missing Chair:** import the JSON, keep the chat private and type `/demo` in editor chat to see a scripted verdict without Gemini. The demo command itself is not a failure injector. To switch outcomes right away, download [the interactive replay](The-Missing-Chair.html) and open it in a browser. To debate your own decision, bind the same Gemini `x-goog-api-key` Header Auth credential in the three HTTP nodes. A full run makes up to seven requests. Use nonconfidential input and check your own quota. Do not make the chat public.
 
 **The False All-Clear:** import the JSON and click **Execute workflow**. Open **Run 13 Triage Fixtures** to see the classifications. No credentials or provider are needed. This is a routing-policy rehearsal, not a production service or monitoring system.
+
+**One Order, Two Kitchen Tickets:** import the JSON, keep it inactive, click **Execute workflow**, and inspect **Run 5 POS Reliability Checks**. The first PASS deliberately observes two tickets in the unsafe control. The other rows cover the atomic write, a lost reply, a changed payload and an unavailable lookup. No real POS is connected.
 
 ## What the checks proved
 
