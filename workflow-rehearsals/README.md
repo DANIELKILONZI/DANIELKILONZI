@@ -19,7 +19,7 @@ Three importable n8n exhibits from Daniel Kilonzi. Both start inactive. The exam
 
 **The False All-Clear:** import the JSON and click **Execute workflow**. Open **Run 13 Triage Fixtures** to see the classifications. No credentials or provider are needed. This is a routing-policy rehearsal, not a production service or monitoring system.
 
-**One Order, Two Kitchen Tickets:** import the JSON, keep it inactive, click **Execute workflow**, and inspect **Run 5 POS Reliability Checks**. The first PASS deliberately observes two tickets in the unsafe control. The other rows cover the atomic write, a lost reply, a changed payload and an unavailable lookup. No real POS is connected.
+**One Order, Two Kitchen Tickets:** import the JSON, keep it inactive, click **Execute workflow**, and inspect **Run 5 POS Reliability Checks**. The first PASS deliberately observes two tickets in the unsafe control. The other rows cover the atomic write, a lost reply, a changed payload and an unavailable lookup. No real POS is connected. The exact published JSON imported inactive into a fresh n8n 2.50.9 instance and returned all five expected results.
 
 ## What the checks proved
 
