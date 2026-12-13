@@ -1,0 +1,67 @@
+{
+  "name": "The False All-Clear | Incident Triage Drill",
+  "nodes": [
+    {
+      "id": "17c88d2d-2c70-46ff-b948-c6440d8ea524",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "6f198890-c296-4759-81ec-5689ba21e1da",
+      "name": "Run 13 Triage Fixtures",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        200
+      ],
+      "parameters": {
+        "jsCode": "const SOURCES = ['github_actions','sentry','deployment_monitor'];\nconst SERVICES = ['device-evidence','automation','demo-environment'];\nconst REASONS = {\n  upstream_timeout: ['Upstream dependency may be timing out.', 'Compare dependency latency and error rates against the last known healthy window.'],\n  deployment_regression: ['The active release may have changed service behavior.', 'Compare the active revision and health graphs with the prior healthy deployment; review rollback readiness.'],\n  elevated_errors: ['The service is returning more errors than expected.', 'Check the first failing operation and compare upstream versus application errors.'],\n  unknown: ['The evidence does not establish a root cause.', 'Gather the service health timeline and the last known healthy deployment.']\n};\nconst P = /^P[1-4]$/;\nfunction normalize(e, now) {\n  if (!e || !SOURCES.includes(e.source) || !SERVICES.includes(e.service) ||\n      typeof e.event_id !== 'string' || !/^[a-zA-Z0-9_-]{1,90}$/.test(e.event_id) ||\n      typeof e.event_at !== 'string' || !/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$/.test(e.event_at) ||\n      !Number.isFinite(Date.parse(e.event_at)) || Date.parse(e.event_at) > now+60000 || Date.parse(e.event_at)<now-1800000 ||\n      !['production','staging'].includes(e.environment) || !['outage','degraded','failed','recovered','unknown'].includes(e.signal) ||\n      typeof e.confirmed !== 'boolean') return null;\n  return { source:e.source,event_id:e.event_id,event_at:e.event_at,affected_service:e.service,environment:e.environment,signal:e.signal, confirmed:e.confirmed,\n    revision:typeof e.revision==='string' && /^[a-f0-9]{7,40}$/.test(e.revision) ? e.revision : null };\n}\nfunction classify(n, model) {\n  const base = n.signal==='outage' && n.environment==='production' ? (n.confirmed?'P1':'P2')\n    : n.signal==='degraded' && n.environment==='production' ? 'P2'\n    : n.signal==='recovered' ? 'P4':'P3';\n  // Severity, service and actions remain deterministic. LLM chooses only a bounded hypothesis code.\n  const usable = model && typeof model==='object' && !Array.isArray(model) &&\n    Object.keys(model).length===4 && P.test(model.severity) && model.affected_service===n.affected_service &&\n    typeof model.root_cause_hypothesis==='string' && Object.hasOwn(REASONS,model.root_cause_hypothesis) &&\n    model.suggested_fix===model.root_cause_hypothesis && n.signal!=='recovered';\n  const code = usable ? model.root_cause_hypothesis : n.revision && n.signal==='failed' ? 'deployment_regression'\n    : n.signal==='degraded' ? 'elevated_errors':'unknown';\n  return {...n, severity:base, hypothesis_code:code,root_cause_hypothesis:REASONS[code][0],suggested_fix:REASONS[code][1],\n    classifier:usable?'MODEL_HYPOTHESIS_ONLY':'RULES', severity_disagreement: Boolean(usable && model.severity!==base),\n    intended_route:['P1','P2'].includes(base)?'URGENT_OPERATOR_REVIEW':'TRACKING_REVIEW',\n    external_actions:0};\n}\nfunction fixtures(now) {\n  const base={event_id:'fixture-1',event_at:new Date(now).toISOString(),source:'github_actions',service:'device-evidence', environment:'production',signal:'outage',confirmed:true};\n  const model={severity:'P4',affected_service:'device-evidence',root_cause_hypothesis:'upstream_timeout',suggested_fix:'upstream_timeout'};\n  return [\n    {input:{...base,logs:'DO_NOT_PERSIST_FIXTURE'},model,expect:['P1','MODEL_HYPOTHESIS_ONLY',true]},\n    {input:{...base,confirmed:false},expect:['P2','RULES',false]},\n    {input:{...base,signal:'degraded',source:'sentry'},expect:['P2','RULES',false]},\n    {input:{...base,signal:'failed',revision:'abcdef1234567',source:'deployment_monitor'},expect:['P3','RULES',false]},\n    {input:{...base,signal:'recovered'},model,expect:['P4','RULES',false]},\n    {input:{...base,environment:'staging'},expect:['P3','RULES',false]},\n    {input:{...base},model:{...model,suggested_fix:'run this arbitrary command'},expect:['P1','RULES',false]},\n    {input:{...base},model:{...model,affected_service:'automation'},expect:['P1','RULES',false]},\n    {input:{...base},model:{...model,root_cause_hypothesis:'constructor',suggested_fix:'constructor'},expect:['P1','RULES',false]},\n    {input:{...base,service:'spoofed'},expect:null},\n    {input:{...base,event_id:'https://invalid'},expect:null},\n    {input:{...base,event_at:new Date(now-1800001).toISOString()},expect:null},\n    {input:{...base,event_at:new Date(now+60001).toISOString()},expect:null}\n  ];\n}\n\nconst now=Date.now();\nconst results=fixtures(now).map(({input,model,expect},i)=>{\n const n=normalize(input,now), r=n?classify(n,model):null;\n const pass=expected(r,expect);\n if (!pass) throw Error('Triage fixture '+(i+1)+' failed');\n return {case:i+1,result:r?.severity??'REJECTED',route:r?.intended_route??null,pass};\n});\nfunction expected(r,e) {return JSON.stringify(r?[r.severity,r.classifier,r.severity_disagreement]:null)===JSON.stringify(e) &&\n   (r===null || (r.external_actions===0 && !JSON.stringify(r).includes('DO_NOT_PERSIST_FIXTURE') && r.intended_route===(['P1','P2'].includes(r.severity)?'URGENT_OPERATOR_REVIEW':'TRACKING_REVIEW')));}\nreturn [{json:{stage:'SYNTHETIC_ONLY',passed:results.length,external_actions:0,results}}];"
+      }
+    },
+    {
+      "parameters": {
+        "content": "## One click. Thirteen synthetic cases.\nClick **Execute workflow**. Open the resulting item: expect **passed: 13** and **external_actions: 0**. One fixture has a model suggesting P4 for a confirmed production outage. The deterministic route stays P1. No credentials, tickets or pages are sent.",
+        "height": 190,
+        "width": 680,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -270,
+        -285
+      ],
+      "id": "9d506965-9f7e-446c-846c-be06b1887aab",
+      "name": "Start here"
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run 13 Triage Fixtures",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "none",
+    "saveDataSuccessExecution": "none",
+    "saveExecutionProgress": false,
+    "saveManualExecutions": false,
+    "executionTimeout": 45
+  },
+  "active": false
+}
