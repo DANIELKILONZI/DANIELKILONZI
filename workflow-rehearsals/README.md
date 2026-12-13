@@ -32,6 +32,12 @@ Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The exampl
 
 [Before you click Retry](./RETRY-OR-HOLD.md) gives you three dummy cases to run: the job never arrived, it finished and lost its reply, or you can’t tell what happened. Use the answer grid to decide whether to retry, recover the result, or hold.
 
+## Case file: one order, two kitchen tickets
+
+Two workers check the same order reference, both see nothing, and both send it. The [POS order race](./POS-ORDER-RACE.cjs) holds both workers at that point so the test doesn't depend on luck. The first run creates two tickets. Run the same race with an atomic create-or-return keyed by the external order reference and both workers get back the same ticket.
+
+Download the file and run `node POS-ORDER-RACE.cjs`. The rehearsal also checks a lost reply, changed items under the same reference, and an unavailable order lookup. It's an in-memory model, not a claim about any real POS. A real installation must confirm where uniqueness is enforced and whether kitchen delivery can independently duplicate a ticket.
+
 ## Bring one workflow you wouldn’t run twice
 
 **For operations teams:** Pick a step that sends, writes or creates something. Tell me what you’d need to see after a timeout before you’d let it run again. We can rehearse the failure on dummy inputs first and agree when to retry, hold or investigate.
