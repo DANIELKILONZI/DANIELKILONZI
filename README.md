@@ -14,9 +14,10 @@ I work on Android systems people have to trust at a front desk, in a field surve
 
 - **Put a tablet to work.** Reception, queue and room displays, or a managed kiosk. [Try the stale screen test](./STALE-SCREEN-TEST.md).
 - **Make a WhatsApp request survive a shift change.** Give the next operator a clear owner, a confirmed status, and a record of what the customer was told. [Try the dispatch handoff test](./ANSWERED-CHAT-TEST.md).
+- **Stop one n8n step from running twice.** Rehearse a lost reply with dummy data and decide when to retry, recover, or hold. [Play The Lost Reply](https://danielkilonzi.github.io/silicon-oath/lab/the-lost-reply.html) · [Scope one workflow](./workflow-rehearsals/README.md#bring-one-workflow-you-wouldnt-run-twice).
 - **Check the failure before you roll out or reset.** Test an Android workflow through a disconnect and restart, or diagnose a handset that rings with no answer controls. [Rehearse a field failure](./FIELD-READINESS.md) · [Read a sample bench handoff](./BENCH-RECORD.md).
 
-**[See all five starting jobs and the full service catalog →](./WORK-WITH-ME.md#start-with-the-job-your-team-owns)**
+**[See the starting jobs and full service catalog →](./WORK-WITH-ME.md#start-with-the-job-your-team-owns)**
 
 **Review my engineering:** [Run the portfolio examples](./FIELDNOTES.md#pick-a-claim-to-check). Each case links to source, tests, and what the result doesn’t prove.
 
@@ -34,6 +35,7 @@ I work on Android systems people have to trust at a front desk, in a field surve
 | --- | --- | --- |
 | Application security | Rewrite one line in a signed inspection and the signature fails. OpenSSL also rejects a single extra newline. | [Browser exhibit](https://danielkilonzi.github.io/silicon-oath/#verify) · [Passing CI run](https://github.com/DANIELKILONZI/silicon-oath/actions/runs/48549797941) |
 | Offline infrastructure | After a simulated disconnect and restart, two peers exchange just the two missing message bodies. A repeat sync sends none. | [Run the scenario](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer#reproduce-a-disconnect-and-rejoin) · [Passing CI run](https://github.com/DANIELKILONZI/Offline-First-Internet-Layer/actions/runs/48551881639) |
+| Automation reliability | Two simulated workers both see “no order.” A lookup before creating produces two mock tickets; an atomic create-or-return produces one. The exact workflow passed five checks in n8n 2.50.9. | [Import the POS case](./workflow-rehearsals/03-one-order-two-kitchen-tickets.n8n.json) · [See all three workflow rehearsals](./workflow-rehearsals/README.md) |
 | Protocol engineering | Python and JavaScript produce identical wire bytes for three fixed values and decode each other’s output. | [See the bytes](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol#see-the-bytes-in-60-seconds) · [Passing CI run](https://github.com/DANIELKILONZI/Human-Readable-Binary-Protocol/actions/runs/48551425175) |
 | Fintech risk tooling | A synthetic flagged case shows an analyst what triggered the flag and which related accounts to review, without deciding the outcome. | [Run the review](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System#run-a-synthetic-analyst-review) · [Passing CI run](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System/actions/runs/48552458024) |
 
