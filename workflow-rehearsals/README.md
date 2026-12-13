@@ -26,7 +26,7 @@ Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The exampl
 
 ## Play The Lost Reply
 
-**Three identical timeouts. Three different outcomes.** [Download the offline drill](./The-Lost-Reply.html) using GitHub’s **Download raw file** button, then open the file in your browser. Inspect the receipt or take your chances. The drill shows whether you recovered one result, created a duplicate, or made a decision without proof. No API key or n8n instance required.
+**Three identical timeouts. Three different outcomes.** [Play The Lost Reply in your browser](https://danielkilonzi.github.io/silicon-oath/lab/the-lost-reply.html) or [download the offline copy](./The-Lost-Reply.html). Inspect the receipt or take your chances. The drill shows whether you recovered one result, created a duplicate, or made a decision without proof. No API key or n8n instance required.
 
 ## Take the field test
 
