@@ -4,6 +4,8 @@
 
 Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
 
+[Run a rehearsal](#try-each-one) · [Bring your own workflow](#bring-one-workflow-you-wouldnt-run-twice)
+
 | Rehearsal | Break it | What you should see |
 |---|---|---|
 | [The Missing Chair](01-the-missing-chair.n8n.json) | One model voice goes missing in the tested failure fixture. The judge still recommends proceeding. | The workflow returns **HOLD**. With two missing voices it doesn't call the judge. |
@@ -21,3 +23,17 @@ Two importable n8n exhibits from Daniel Kilonzi. Both start inactive. The exampl
 - The incident classifier passes all **13** embedded cases. The model can supply a bounded diagnostic hypothesis, but deterministic rules own the severity and intended routing. Nothing is sent to external services.
 
 **Inspect and import:** open a JSON file in this folder, download its raw bytes, and use **Import from File** in n8n. Don't paste API keys into node fields. These exports do not activate schedules or publish to public chat.
+
+## Bring one workflow you wouldn’t run twice
+
+**For operations teams:** Pick a step that sends, writes or creates something. Tell me what you’d need to see after a timeout before you’d let it run again. We can rehearse the failure on dummy inputs first and agree when to retry, hold or investigate.
+
+**For creators:** Bring one recording you own or license. A Shorts Foundry pilot can compare two cuts, render one vertical preview and check that a repeat gives you the same approved delivery. Leave the publishing account disconnected for the first run. The [render recovery write-up](https://www.linkedin.com/posts/daniel-kimeu_i-rendered-a-short-then-i-simulated-losing-share-7537965357274324992-tMxc/) describes a staging rehearsal, not a live upload.
+
+[Message Daniel on LinkedIn](https://www.linkedin.com/in/daniel-kimeu/) with three lines:
+
+> The step I wouldn’t run twice: …  
+> What must never happen twice: …  
+> What would prove it worked the first time: …
+
+Use a made-up example. Leave out API keys, workflow exports and customer data.
