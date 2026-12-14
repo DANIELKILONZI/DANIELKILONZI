@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="210" viewBox="0 0 1080 210" role="img" aria-labelledby="t d">
+<title id="t">The Handoff Bench</title><desc id="d">An illustrative signal trace joins three labelled checkpoints: observe, test, hand off.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#96b3b0" stroke-opacity=".14" fill="none"/></pattern></defs>
+<rect width="1080" height="210" rx="18" fill="#142322"/><rect x="1" y="1" width="1078" height="208" rx="17" fill="none" stroke="#59706b"/>
+<rect x="24" y="22" width="1032" height="166" fill="url(#grid)"/>
+<text x="47" y="77" fill="#f5eddb" font-family="Georgia,serif" font-size="48" font-weight="700">The Handoff Bench</text>
+<path d="M49 112h138l22-15 22 29 26-14h113l23-24 22 43 29-19h127l23-15 25 29 25-14h143l22-24 22 24h147" fill="none" stroke="#e3b176" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#142322" stroke="#e3b176" stroke-width="4"><circle cx="50" cy="112" r="7"/><circle cx="471" cy="112" r="7"/><circle cx="855" cy="112" r="7"/></g>
+<g fill="#e9dbc4" font-family="monospace" font-size="26" font-weight="700"><text x="47" y="161">01 OBSERVE</text><text x="464" y="161">02 TEST</text><text x="848" y="161">03 HAND OFF</text></g>
+</svg>
