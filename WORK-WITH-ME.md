@@ -1,66 +1,56 @@
 # Hand me one job
 
-**Daniel Kilonzi Kimeu · Independent Android Systems Engineer**
+**Daniel Kilonzi Kimeu · Independent Android systems engineering**
 
-Tell me what the device should do, what it actually does, and what must stay untouched. We’ll agree what to check and what you’ll get back before work starts.
+The power is back. The queue display is frozen on ticket 18. The queue is already on 27. That gap is the job: give staff a screen they can recover and a way to tell when it’s showing old information.
+
+I start with one device, one workflow, or one batch decision. Before work starts, we agree on what must stay untouched and what your team will accept as a pass.
 
 ## Start with the job your team owns
 
-### Operations and facilities · One screen that tells the truth
-For a reception desk, queue, meeting room or staff station. Start with one compatible tablet and one owner for the content. At handover, your staff should know how to update the screen, what a restart does, and what the display says when its information is out of date.
+### 01 · Diagnose the device before replacing a part
+**For repair benches and IT desks.** Bring one approved device, its model, what changed, and the last thing it still does. I scope bootloop or apparent-brick recovery, kernel-log and thermal diagnosis, and authorized data recovery on supported devices. **You get:** a bench record with observations, checks I couldn’t run, and the next decision. We agree before any reset or firmware change.
 
-[Try the stale screen test](./STALE-SCREEN-TEST.md) · [Scope one screen](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen)
+[See a sample bench record](./BENCH-RECORD.md) · [Scope a diagnosis](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-recovery)
 
-### Dispatch and customer operations · One WhatsApp request that survives a shift change
-Start with one repeat request: move a pickup, change a booking, or escalate a missed delivery. Rehearse it with dummy messages. The next person should be able to see who owns it, what was confirmed, and what the customer was told without reading the whole chat.
+### 02 · Put one Android tablet to work
+**For facilities and fleet IT.** Reception and queue screens, visitor check-in, meeting-room panels, signage or advertising, and internal dashboards. For managed fleets, I also scope MDM, single-app kiosk provisioning, supported hardware restrictions, and authorized GPS or asset-tracking integration. **You get:** an agreed setup and an operator checklist covering restart, lost connection, and handoff. Start with one compatible device and one staff role before committing to a batch.
 
-[Try the Answered Chat Test](./ANSWERED-CHAT-TEST.md) · [Scope one request](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-automation)
+[Try the stale-screen test](./STALE-SCREEN-TEST.md) · [Scope a display](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen) · [Scope a managed device](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-fleet)
 
-### Fleet IT · One device you can set up again
-Start with one authorized Android device and one staff role. Agree which app or features the role needs and who can maintain the setup. At handover, IT gets the known configuration and a checklist for provisioning the next compatible device.
+### 03 · Make a device more private without breaking Monday
+**For IT leads and privacy-minded teams.** Name the one app that must still work. Options include a compatible custom Android build, including de-Googling where supported, secure workspaces and encrypted storage, debloating, telemetry reduction, and authorized malware or spyware audits. **You get:** a record of changes, a check of the critical app, and anything the assessment could not rule out.
 
-[Scope the first managed device](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-fleet)
+[Scope a hardening review](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-security)
 
-### Product and field teams · One workflow that has to survive a restart
-Start with one Android workflow and a test account. A field team might ask whether a saved dummy interview arrives exactly once after a disconnect and restart. A release team might ask whether a bug repeats on the models it actually ships to. You get the result by device and the steps to reproduce it.
+### 04 · Decide which units can leave the bench
+**For refurbishers and IT asset managers.** Start with one representative unit and agree what qualifies it for release. I scope supported cryptographic erasure, region-specific firmware, and supported downgrades when appropriate. **You get:** a release, hold, or firmware-review decision with the checks behind it. The work record is not a compliance certification.
 
-[Read the one-phone rehearsal](./FIELD-READINESS.md) · [Scope a field check](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-field) · [Scope a release test](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-qa)
+[Scope firmware and release work](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-firmware)
 
-### Repair and IT · One fault, before anyone resets the device
-The phone rings. The screen stays dark. There’s nothing to tap. That’s a finding, not a reason to order a screen. Start with the symptom and what must stay untouched. You get a record of what was observed, what remains unknown, and the next check worth doing.
+### 05 · Automate a handoff or test an app on real devices
+**For dispatch, product, QA, and field IT.** Start with one WhatsApp Business request, one n8n action you wouldn’t run twice, or one Android flow to reproduce on agreed models. I scope WhatsApp automation, Appium device farms, and portable terminals for authorized defensive network inventory and configuration checks. **You get:** a tested handoff, a reproducible result by device, or a scoped defensive assessment. For field apps, I can rehearse offline capture and reconnection with dummy submissions.
 
-[See a sample Bench Record](./BENCH-RECORD.md) · [Scope a diagnosis](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-recovery)
+[Try the Answered Chat Test](./ANSWERED-CHAT-TEST.md) · [Try the n8n rehearsals](./workflow-rehearsals/README.md) · [Read the field-readiness rehearsal](./FIELD-READINESS.md) · [Scope QA](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-qa)
+
+### 06 · Preserve material before anyone changes the device
+**For law firms and authorized investigators.** Start with the device type and the scope of preservation, without sending case material in a first message. I scope lawful e-discovery collection, forensic imaging where feasible, and documented custody and transfer. **You get:** a record of what was collected, by whom, and what was handed over. Preservation alone does not establish how the material originated.
+
+[Scope evidence preservation](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-evidence)
+
+### 07 · Decide whether a cellular anomaly deserves investigation
+**For security and field IT.** Overwatch is a scoped assessment for unusual cellular activity on supported equipment. **You get:** observations worth reviewing and an account of what remains unconfirmed. A flag does not identify a fake tower or prove interception.
 
 ## Full service catalog
 
-| If this sounds familiar | A sensible first job | What you can take back to your team |
-| --- | --- | --- |
-| **Visitors keep asking where to go.** | [Scope one reception, queue, or room screen](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen). Agree who updates it and what it says if Wi-Fi drops. | A configured screen on a compatible tablet and a staff handover with restart and offline checks. |
-| **A device won't boot, overheats, or has a dark screen.** | [Start with one device and the visible symptom](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-recovery). Agree what can be checked before any reset, recovery, or firmware work. | A fault note that separates observations, likely causes, and what still needs testing. |
-| **The app bug only happens in the field.** | [Pick one Android workflow](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-qa). Reproduce it on agreed devices with test accounts and dummy data. | Repeatable steps and a device-by-device result your developer can act on. |
-| **Staff tablets aren't ready for the next shift.** | [Set up one managed device](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-fleet). Agree kiosk rules, allowed features, and any authorized tracking before rollout. | A known configuration and a checklist for setting up the next unit. |
-| **IT needs to tighten what a device or network exposes.** | [Scope an authorized security review](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-security). Focus on agreed device settings, suspected unwanted software, or network inventory and configuration. | A record of checks and approved changes, with remaining risks stated. |
-| **A handset needs to be preserved or retired.** | [Agree the evidence scope first](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-evidence). Confirm authority, custody, and retention before imaging or erasing anything. | A traceable work record for the agreed handling. |
-| **A customer message gets answered but the job disappears.** [Try the Answered Chat Test](./ANSWERED-CHAT-TEST.md). | [Map one WhatsApp Business request](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-automation). Agree who owns it and when a person takes over. | A tested intake and handoff flow for that request type. |
-| **The current Android build doesn't fit the job.** | [Check compatibility before changing the OS](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-firmware). Scope a supported recovery, custom OS, or privacy workspace on an authorized device. | A record of what changed or why the device should be left as is. |
-
-**Running a survey or field study?** [Start with the one-phone readiness rehearsal](./FIELD-READINESS.md). It checks what the interviewer sees offline and what the supervisor receives after reconnecting.
-
-### Automation teams · The job finished, but the reply never came back
-
-Bring one n8n workflow and the step you’d hesitate to run twice. I’ll start with a dummy event and look for evidence the action completed before deciding whether to retry. The goal is a repeatable test and a clear handoff for uncertain outcomes.
-
-[Try the public workflow rehearsals](./workflow-rehearsals/README.md) · [Scope one workflow](./workflow-rehearsals/README.md#bring-one-workflow-you-wouldnt-run-twice)
+[See the illustrated service catalog and intake routes](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html). The offers above are independent engineering services. For a separate Silicon Oath device-evidence pilot, [see the five-handset proposal](https://danielkilonzi.github.io/silicon-oath/#pilot).
 
 ## See how I work before you contact me
 
-- **[See a sample Bench Record](./BENCH-RECORD.md).** See what I'd hand back after a diagnosis: what I observed, what stayed unknown, and the next decision. Copy the blank template into your own ticket.
-- **[Try the Wi-Fi failure rehearsal](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#tt-failure-test).** An interactive concept shows how a room panel can stop saying “Available” when it no longer knows. This is a simulation, not a client installation.
-- **[Read the Engineering Fieldbook](./FIELDNOTES.md).** Runnable examples, source, and the limits of each result.
-- **[Check a signed Silicon Oath sample](https://danielkilonzi.github.io/silicon-oath/#verify).** The record is synthetic; the signature check is real. Silicon Oath partner pilots are separate from the independent services above.
+[Open the Engineering Fieldbook](./FIELDNOTES.md) for runnable examples, source, and the limits of each result. The public samples are rehearsals or synthetic records, not client results.
 
 ## A first message is enough
 
-> Hi Daniel, I own [workflow] for [team]. Right now [specific failure]. We’d know the first job worked if [what we could see or verify]. We need to keep [what must stay untouched] as is.
+> I own **[workflow]**. It fails when **[specific situation]**. I’ll know it works when **[observable result]**. Please leave **[what must stay untouched]** as is.
 
-[Message me on LinkedIn](https://www.linkedin.com/in/daniel-kimeu/). Leave out passwords, device identifiers, client files, and customer records.
+[Message me on LinkedIn](https://www.linkedin.com/in/daniel-kimeu/). A model name is useful; passwords, device identifiers, and customer or case files can wait for a scoped handoff.
