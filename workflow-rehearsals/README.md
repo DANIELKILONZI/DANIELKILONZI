@@ -2,7 +2,7 @@
 
 **Break the workflow on purpose. Then watch what it refuses to do.**
 
-Three importable n8n exhibits from Daniel Kilonzi. Both start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
+Three importable n8n exhibits from Daniel Kilonzi. All three start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
 
 [Run a rehearsal](#try-each-one) · [Bring your own workflow](#bring-one-workflow-you-wouldnt-run-twice)
 
@@ -10,7 +10,6 @@ Three importable n8n exhibits from Daniel Kilonzi. Both start inactive. The exam
 |---|---|---|
 | [The Missing Chair](01-the-missing-chair.n8n.json) | One model voice goes missing in the tested failure fixture. The judge still recommends proceeding. | The workflow returns **HOLD**. With two missing voices it doesn't call the judge. |
 | [The False All-Clear](02-the-false-all-clear.n8n.json) | A mock model proposes **P4** for a confirmed production outage. | The rules keep it at **P1**. The drill runs 13 fixtures without paging anyone or opening tickets. |
-
 | [One Order, Two Kitchen Tickets](03-one-order-two-kitchen-tickets.n8n.json) | Both workers see the same missing order before either makes a write. | The unsafe control makes two tickets. The atomic create-or-return makes one. |
 
 ## Try each one
