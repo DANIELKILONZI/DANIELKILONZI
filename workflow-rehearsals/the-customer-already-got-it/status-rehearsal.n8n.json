@@ -1,0 +1,63 @@
+{
+  "name": "The Customer Already Got It | Sandbox",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "id": "a0ffaeff-ec90-4a98-8c49-5ce92a050a18",
+      "name": "Run synthetic cases",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "b0ffaeff-ec90-4a98-8c49-5ce92a050a19",
+      "name": "Check decisions and show evidence",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        250,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "function run() {\n  const scenarios = [\n    { name:\"Delivered before stale out-for-delivery\", rows:[[\"b\",3,\"DELIVERED\"],[\"a\",2,\"OUT_FOR_DELIVERY\"]], expected:[\"WOULD_NOTIFY\",\"IGNORE_STALE\"] },\n    { name:\"Courier retries same event\", rows:[[\"a\",1,\"OUT_FOR_DELIVERY\"],[\"a\",1,\"OUT_FOR_DELIVERY\"]], expected:[\"WOULD_NOTIFY\",\"IGNORE_DUPLICATE\"] },\n    { name:\"Different event IDs, same milestone\", rows:[[\"a\",1,\"OUT_FOR_DELIVERY\"],[\"b\",2,\"OUT_FOR_DELIVERY\"]], expected:[\"WOULD_NOTIFY\",\"IGNORE_UNCHANGED\"] },\n    { name:\"Same event ID, contradictory facts\", rows:[[\"a\",1,\"OUT_FOR_DELIVERY\"],[\"a\",2,\"DELIVERED\"]], expected:[\"WOULD_NOTIFY\",\"HOLD_EVENT_CONFLICT\"] },\n    { name:\"Newer sequence contradicts terminal state\", rows:[[\"a\",3,\"DELIVERED\"],[\"b\",4,\"OUT_FOR_DELIVERY\"]], expected:[\"WOULD_NOTIFY\",\"HOLD_REGRESSION\"] },\n    { name:\"No trustworthy sequence\", rows:[[\"a\",null,\"DELIVERED\"]], expected:[\"HOLD_INVALID\"] },\n    { name:\"Same version, different status\", rows:[[\"a\",3,\"DELIVERED\"],[\"b\",3,\"OUT_FOR_DELIVERY\"]], expected:[\"WOULD_NOTIFY\",\"HOLD_SEQUENCE_CONFLICT\"] }\n  ];\n  const ranks = new Map([[\"BOOKED\",1],[\"OUT_FOR_DELIVERY\",2],[\"DELIVERED\",3]]);\n  const results = scenarios.map(({name,rows,expected})=>{\n    const seen=new Map(); let last=null;\n    const decisions=rows.map(([eventId,seq,status])=>{\n      const before=last?.status??null;\n      const key=JSON.stringify([seq,status]); let decision;\n      if(!eventId || !Number.isSafeInteger(seq) || seq<1 || !ranks.has(status)) decision=\"HOLD_INVALID\";\n      else if(seen.has(eventId)) decision=seen.get(eventId)===key?\"IGNORE_DUPLICATE\":\"HOLD_EVENT_CONFLICT\";\n      else {\n        seen.set(eventId,key);\n        if(last && seq<last.seq) decision=\"IGNORE_STALE\";\n        else if(last && seq===last.seq && status!==before) decision=\"HOLD_SEQUENCE_CONFLICT\";\n        else if(last && ranks.get(status)<ranks.get(before)) decision=\"HOLD_REGRESSION\";\n        else if(status===before){decision=\"IGNORE_UNCHANGED\"; last={seq,status};}\n        else {decision=\"WOULD_NOTIFY\"; last={seq,status};}\n      }\n      return {eventId,seq,status,before,decision,stateAfter:last?.status??null,externalSends:0};\n    });\n    const passed=JSON.stringify(decisions.map(x=>x.decision))===JSON.stringify(expected);\n    return {name,passed,expected,decisions};\n  });\n  const summary={mode:\"SIMULATION_ONLY\",checksPassed:results.filter(x=>x.passed).length,checksTotal:results.length,externalSends:0};\n  if(summary.checksPassed!==summary.checksTotal)throw new Error(JSON.stringify(results.filter(x=>!x.passed)));\n  return {summary,results};\n}\nreturn [{json:run()}];"
+      }
+    },
+    {
+      "id": "c0ffaeff-ec90-4a98-8c49-5ce92a050a20",
+      "name": "Rehearsal notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -30,
+        -270
+      ],
+      "parameters": {
+        "width": 560,
+        "height": 220,
+        "content": "## The customer already got it.\nA late courier event says “out for delivery” after the system recorded “delivered”. Run the seven synthetic cases and inspect the decisions.\n\n`WOULD_NOTIFY` is a simulation. No outbound nodes, credentials, schedules, or live recipient data."
+      }
+    }
+  ],
+  "connections": {
+    "Run synthetic cases": {
+      "main": [
+        [
+          {
+            "node": "Check decisions and show evidence",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {}
+}
