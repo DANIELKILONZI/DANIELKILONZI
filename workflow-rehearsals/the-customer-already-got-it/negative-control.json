@@ -1,0 +1,8 @@
+{
+  "n8nVersion": "2.50.9",
+  "control": "Only the stale-event branch was changed to WOULD_NOTIFY in a disposable copy.",
+  "expected": "n8n rejects the execution when the stale case expects IGNORE_STALE.",
+  "observed": "n8n execution failed with the named stale-event case and both decision labels.",
+  "exitCode": 1,
+  "mutantIncludedInDistribution": false
+}
