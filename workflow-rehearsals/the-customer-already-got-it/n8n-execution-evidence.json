@@ -1,0 +1,199 @@
+{
+  "verification": "Imported inactive into a disposable SQLite environment, exported to verify the saved workflow, then manually executed by ID with the n8n server CLI.",
+  "n8nVersion": "2.50.9",
+  "workflowPublished": false,
+  "summary": {
+    "mode": "SIMULATION_ONLY",
+    "checksPassed": 7,
+    "checksTotal": 7,
+    "externalSends": 0
+  },
+  "results": [
+    {
+      "name": "Delivered before stale out-for-delivery",
+      "passed": true,
+      "expected": [
+        "WOULD_NOTIFY",
+        "IGNORE_STALE"
+      ],
+      "decisions": [
+        {
+          "eventId": "b",
+          "seq": 3,
+          "status": "DELIVERED",
+          "before": null,
+          "decision": "WOULD_NOTIFY",
+          "stateAfter": "DELIVERED",
+          "externalSends": 0
+        },
+        {
+          "eventId": "a",
+          "seq": 2,
+          "status": "OUT_FOR_DELIVERY",
+          "before": "DELIVERED",
+          "decision": "IGNORE_STALE",
+          "stateAfter": "DELIVERED",
+          "externalSends": 0
+        }
+      ]
+    },
+    {
+      "name": "Courier retries same event",
+      "passed": true,
+      "expected": [
+        "WOULD_NOTIFY",
+        "IGNORE_DUPLICATE"
+      ],
+      "decisions": [
+        {
+          "eventId": "a",
+          "seq": 1,
+          "status": "OUT_FOR_DELIVERY",
+          "before": null,
+          "decision": "WOULD_NOTIFY",
+          "stateAfter": "OUT_FOR_DELIVERY",
+          "externalSends": 0
+        },
+        {
+          "eventId": "a",
+          "seq": 1,
+          "status": "OUT_FOR_DELIVERY",
+          "before": "OUT_FOR_DELIVERY",
+          "decision": "IGNORE_DUPLICATE",
+          "stateAfter": "OUT_FOR_DELIVERY",
+          "externalSends": 0
+        }
+      ]
+    },
+    {
+      "name": "Different event IDs, same milestone",
+      "passed": true,
+      "expected": [
+        "WOULD_NOTIFY",
+        "IGNORE_UNCHANGED"
+      ],
+      "decisions": [
+        {
+          "eventId": "a",
+          "seq": 1,
+          "status": "OUT_FOR_DELIVERY",
+          "before": null,
+          "decision": "WOULD_NOTIFY",
+          "stateAfter": "OUT_FOR_DELIVERY",
+          "externalSends": 0
+        },
+        {
+          "eventId": "b",
+          "seq": 2,
+          "status": "OUT_FOR_DELIVERY",
+          "before": "OUT_FOR_DELIVERY",
+          "decision": "IGNORE_UNCHANGED",
+          "stateAfter": "OUT_FOR_DELIVERY",
+          "externalSends": 0
+        }
+      ]
+    },
+    {
+      "name": "Same event ID, contradictory facts",
+      "passed": true,
+      "expected": [
+        "WOULD_NOTIFY",
+        "HOLD_EVENT_CONFLICT"
+      ],
+      "decisions": [
+        {
+          "eventId": "a",
+          "seq": 1,
+          "status": "OUT_FOR_DELIVERY",
+          "before": null,
+          "decision": "WOULD_NOTIFY",
+          "stateAfter": "OUT_FOR_DELIVERY",
+          "externalSends": 0
+        },
+        {
+          "eventId": "a",
+          "seq": 2,
+          "status": "DELIVERED",
+          "before": "OUT_FOR_DELIVERY",
+          "decision": "HOLD_EVENT_CONFLICT",
+          "stateAfter": "OUT_FOR_DELIVERY",
+          "externalSends": 0
+        }
+      ]
+    },
+    {
+      "name": "Newer sequence contradicts terminal state",
+      "passed": true,
+      "expected": [
+        "WOULD_NOTIFY",
+        "HOLD_REGRESSION"
+      ],
+      "decisions": [
+        {
+          "eventId": "a",
+          "seq": 3,
+          "status": "DELIVERED",
+          "before": null,
+          "decision": "WOULD_NOTIFY",
+          "stateAfter": "DELIVERED",
+          "externalSends": 0
+        },
+        {
+          "eventId": "b",
+          "seq": 4,
+          "status": "OUT_FOR_DELIVERY",
+          "before": "DELIVERED",
+          "decision": "HOLD_REGRESSION",
+          "stateAfter": "DELIVERED",
+          "externalSends": 0
+        }
+      ]
+    },
+    {
+      "name": "No trustworthy sequence",
+      "passed": true,
+      "expected": [
+        "HOLD_INVALID"
+      ],
+      "decisions": [
+        {
+          "eventId": "a",
+          "seq": null,
+          "status": "DELIVERED",
+          "before": null,
+          "decision": "HOLD_INVALID",
+          "stateAfter": null,
+          "externalSends": 0
+        }
+      ]
+    },
+    {
+      "name": "Same version, different status",
+      "passed": true,
+      "expected": [
+        "WOULD_NOTIFY",
+        "HOLD_SEQUENCE_CONFLICT"
+      ],
+      "decisions": [
+        {
+          "eventId": "a",
+          "seq": 3,
+          "status": "DELIVERED",
+          "before": null,
+          "decision": "WOULD_NOTIFY",
+          "stateAfter": "DELIVERED",
+          "externalSends": 0
+        },
+        {
+          "eventId": "b",
+          "seq": 3,
+          "status": "OUT_FOR_DELIVERY",
+          "before": "DELIVERED",
+          "decision": "HOLD_SEQUENCE_CONFLICT",
+          "stateAfter": "DELIVERED",
+          "externalSends": 0
+        }
+      ]
+    }
+  ]
+}
