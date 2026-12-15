@@ -2,7 +2,7 @@
 
 **Break the workflow on purpose. Then watch what it refuses to do.**
 
-Three importable n8n exhibits from Daniel Kilonzi. All three start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
+Four importable n8n exhibits from Daniel Kilonzi. All four start inactive. The examples use synthetic data, and no private workflow backups, credentials, account identifiers, or customer records are included.
 
 [Run a rehearsal](#try-each-one) · [Bring your own workflow](#bring-one-workflow-you-wouldnt-run-twice)
 
@@ -11,6 +11,7 @@ Three importable n8n exhibits from Daniel Kilonzi. All three start inactive. The
 | [The Missing Chair](01-the-missing-chair.n8n.json) | One model voice goes missing in the tested failure fixture. The judge still recommends proceeding. | The workflow returns **HOLD**. With two missing voices it doesn't call the judge. |
 | [The False All-Clear](02-the-false-all-clear.n8n.json) | A mock model proposes **P4** for a confirmed production outage. | The rules keep it at **P1**. The drill runs 13 fixtures without paging anyone or opening tickets. |
 | [One Order, Two Kitchen Tickets](03-one-order-two-kitchen-tickets.n8n.json) | Both workers see the same missing order before either makes a write. | The unsafe control makes two tickets. The atomic create-or-return makes one. |
+| [The Customer Already Got It](the-customer-already-got-it/) | A courier reports a parcel delivered. An older “out for delivery” update arrives late. | The workflow ignores the older update and holds a newer contradiction for review. No messages are sent. |
 
 ## Try each one
 
@@ -19,6 +20,8 @@ Three importable n8n exhibits from Daniel Kilonzi. All three start inactive. The
 **The False All-Clear:** import the JSON and click **Execute workflow**. Open **Run 13 Triage Fixtures** to see the classifications. No credentials or provider are needed. This is a routing-policy rehearsal, not a production service or monitoring system.
 
 **One Order, Two Kitchen Tickets:** import the JSON, keep it inactive, click **Execute workflow**, and inspect **Run 5 POS Reliability Checks**. The first PASS deliberately observes two tickets in the unsafe control. The other rows cover the atomic write, a lost reply, a changed payload and an unavailable lookup. No real POS is connected. The exact published JSON imported inactive into a fresh n8n 2.50.9 instance and returned all five expected results.
+
+**The Customer Already Got It:** import the [workflow JSON](the-customer-already-got-it/status-rehearsal.n8n.json), run it manually, and open **Check decisions and show evidence**. All seven synthetic cases passed in n8n 2.50.9. A deliberately broken copy failed on the stale update. [Read the two test receipts](the-customer-already-got-it/#verification).
 
 ## What the checks proved
 
