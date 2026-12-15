@@ -1,45 +1,74 @@
-# Hand me one job
+# Work with Daniel
 
-**Daniel Kilonzi Kimeu · Independent Android systems engineering**
+<img src="./assets/work-order-queue.svg" width="100%" alt="Illustrative work order: power is back, but the display is frozen on ticket 18 while staff are calling 27.">
 
-The power is back. The queue display is frozen on ticket 18. The queue is already on 27. That gap is the job: give staff a screen they can recover and a way to tell when it’s showing old information.
+**Independent Android systems engineering**
 
-I start with one device, one workflow, or one batch decision. Before work starts, we agree on what must stay untouched and what your team will accept as a pass.
+The power came back. The display didn’t catch up. Start with one device, one workflow or one batch decision. Before I touch it, we agree on what must stay untouched and what your team will accept as a pass.
+
+[**Message me on LinkedIn**](https://www.linkedin.com/in/daniel-kimeu/) · [**See the engineering examples**](./FIELDNOTES.md)
 
 ## Start with the job your team owns
 
-### 01 · Diagnose the device before replacing a part
-**For repair benches and IT desks.** Bring one approved device, its model, what changed, and the last thing it still does. I scope bootloop or apparent-brick recovery, kernel-log and thermal diagnosis, and authorized data recovery on supported devices. **You get:** a bench record with observations, checks I couldn’t run, and the next decision. We agree before any reset or firmware change.
+**Device on the bench:** [01 Diagnose](#01--diagnose-before-replacing-a-part) · [03 Harden](#03--make-it-more-private-without-breaking-monday) · [04 Release](#04--decide-what-can-leave-the-bench)
+
+**System in use:** [02 Deploy](#02--put-one-android-tablet-to-work) · [05 Automate or test](#05--automate-the-handoff-or-test-the-app)
+
+**Evidence to review:** [06 Preserve](#06--preserve-material-before-it-changes) · [07 Investigate](#07--review-a-cellular-anomaly)
+
+### 01 · Diagnose before replacing a part
+
+**Bring:** one authorized device, its model, what changed, and the last thing it still does. I scope bootloop and apparent-brick recovery, kernel-log analysis, thermal diagnostics and authorized data recovery on supported devices.
+
+**Get:** a bench record of observations, unrun checks and the next decision. We agree before a reset or firmware change.
 
 [See a sample bench record](./BENCH-RECORD.md) · [Scope a diagnosis](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-recovery)
 
 ### 02 · Put one Android tablet to work
-**For facilities and fleet IT.** Reception and queue screens, visitor check-in, meeting-room panels, signage or advertising, and internal dashboards. For managed fleets, I also scope MDM, single-app kiosk provisioning, supported hardware restrictions, and authorized GPS or asset-tracking integration. **You get:** an agreed setup and an operator checklist covering restart, lost connection, and handoff. Start with one compatible device and one staff role before committing to a batch.
 
-[Try the stale-screen test](./STALE-SCREEN-TEST.md) · [Scope a display](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen) · [Scope a managed device](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-fleet)
+**Bring:** one compatible tablet and one staff role. I scope queue and reception displays, visitor check-in, meeting-room panels, signage, advertising and dashboards. For fleets: MDM, single-app kiosk mode, supported hardware restrictions and authorized GPS or asset tracking.
 
-### 03 · Make a device more private without breaking Monday
-**For IT leads and privacy-minded teams.** Name the one app that must still work. Options include a compatible custom Android build, including de-Googling where supported, secure workspaces and encrypted storage, debloating, telemetry reduction, and authorized malware or spyware audits. **You get:** a record of changes, a check of the critical app, and anything the assessment could not rule out.
+**Get:** the agreed setup and a staff checklist for restart, lost connection and handoff.
+
+[Try the stale-screen test](./STALE-SCREEN-TEST.md) · [Scope a display](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-screen) · [Scope a fleet device](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-fleet)
+
+### 03 · Make it more private without breaking Monday
+
+**Bring:** the device model and the one app that must still work. Options include supported custom Android builds and de-Googling, secure workspaces, encrypted storage, debloating, telemetry reduction and authorized malware or spyware audits.
+
+**Get:** a change record, a check of the critical app and what remains unverified.
 
 [Scope a hardening review](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-security)
 
-### 04 · Decide which units can leave the bench
-**For refurbishers and IT asset managers.** Start with one representative unit and agree what qualifies it for release. I scope supported cryptographic erasure, region-specific firmware, and supported downgrades when appropriate. **You get:** a release, hold, or firmware-review decision with the checks behind it. The work record is not a compliance certification.
+### 04 · Decide what can leave the bench
+
+**Bring:** a representative unit and your release criteria. I scope supported cryptographic erasure, region-specific firmware and supported downgrades where appropriate.
+
+**Get:** a release, hold or firmware-review decision with the checks behind it. This is a work record, not a compliance certification.
 
 [Scope firmware and release work](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-firmware)
 
-### 05 · Automate a handoff or test an app on real devices
-**For dispatch, product, QA, and field IT.** Start with one WhatsApp Business request, one n8n action you wouldn’t run twice, or one Android flow to reproduce on agreed models. I scope WhatsApp automation, Appium device farms, and portable terminals for authorized defensive network inventory and configuration checks. **You get:** a tested handoff, a reproducible result by device, or a scoped defensive assessment. For field apps, I can rehearse offline capture and reconnection with dummy submissions.
+### 05 · Automate the handoff or test the app
+
+**Bring:** one WhatsApp Business request, one n8n action you wouldn’t run twice, or one Android workflow to test. I scope WhatsApp automation, Appium device farms and portable terminals for authorized defensive network inventory and configuration checks.
+
+**Get:** a tested handoff, a reproducible result by device or a scoped defensive assessment. Field QA can include offline capture and reconnection using dummy submissions.
 
 [Try the Answered Chat Test](./ANSWERED-CHAT-TEST.md) · [Try the n8n rehearsals](./workflow-rehearsals/README.md) · [Read the field-readiness rehearsal](./FIELD-READINESS.md) · [Scope QA](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-qa)
 
-### 06 · Preserve material before anyone changes the device
-**For law firms and authorized investigators.** Start with the device type and the scope of preservation, without sending case material in a first message. I scope lawful e-discovery collection, forensic imaging where feasible, and documented custody and transfer. **You get:** a record of what was collected, by whom, and what was handed over. Preservation alone does not establish how the material originated.
+### 06 · Preserve material before it changes
+
+**Bring:** the device type and preservation scope. I scope authorized e-discovery, forensic imaging where feasible, and documented custody and transfer.
+
+**Get:** a record of what was collected, by whom and what was handed over. Preservation alone doesn’t establish how the material originated.
 
 [Scope evidence preservation](https://mullahsblog254.blogspot.com/p/hire-daniel-engineering-services.html#brief-evidence)
 
-### 07 · Decide whether a cellular anomaly deserves investigation
-**For security and field IT.** Overwatch is a scoped assessment for unusual cellular activity on supported equipment. **You get:** observations worth reviewing and an account of what remains unconfirmed. A flag does not identify a fake tower or prove interception.
+### 07 · Review a cellular anomaly
+
+**Bring:** your device model and a description of the unusual activity. Overwatch is a scoped assessment on supported equipment.
+
+**Get:** observations worth reviewing and what remains unconfirmed. A flag does not identify a fake tower or prove interception.
 
 ## Full service catalog
 
