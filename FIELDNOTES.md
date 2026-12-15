@@ -1,21 +1,18 @@
 # Engineering Fieldbook
 
-**Four systems. Four ways to check the claim.**
+**Five experiments. Start with what each one actually showed.**
 
-A device rings, but its display stays dark. Two peers keep writing while they can’t reach one another. A parser has to explain a byte it didn’t expect. A risk score lands on an analyst’s desk. In each case, the next person needs more than “it worked.” They need something they can check.
-
-Each entry links to the exact public revision and the run that tested it. No production access or customer records are required.
+<img src="./assets/fieldbook-results.svg" width="100%" alt="Results: original signature passes and edited record fails; offline rejoin moves two message bodies and repeat moves zero; three cross-language wire vectors match; one synthetic case is flagged for review; atomic creation reduces two mock tickets to one.">
 
 ## Pick a claim to check
 
-| If you're assessing… | Start here | What you should see | Where it stops |
-| --- | --- | --- | --- |
-| Record integrity | [01 · Evidence survives the handoff](#01--evidence-must-survive-the-handoff) | The original sample verifies. Changing one line invalidates it. | Synthetic record and demonstration key, not inspection accuracy or device identity. |
-| Offline recovery | [02 · Lost connection, retained work](#02--losing-contact-shouldnt-lose-the-work) | After rejoin, two missing message bodies travel in total. A repeat run sends none. | Simulated link failure, not a physical radio or throughput test. |
-| Cross-language interoperability | [03 · Read the wire](#03--you-should-be-able-to-read-the-wire) | Python and JavaScript produce identical bytes on three fixed vectors and decode each other's output. | Three vectors, not coverage across all types and implementations. |
-| Reviewable risk signals | [04 · Give the analyst a starting point](#04--a-flag-should-give-an-analyst-somewhere-to-start) | One synthetic case shows the reason for review and related accounts. | A workflow check, not a fraud finding or an accuracy estimate. |
+- **01 · [Signed record](#01--evidence-must-survive-the-handoff).** Change one finding and see what the signature check can prove.
+- **02 · [Offline rejoin](#02--losing-contact-shouldnt-lose-the-work).** Read what crosses the link after peers reconnect.
+- **03 · [Binary codec](#03--you-should-be-able-to-read-the-wire).** Match Python and JavaScript at the byte level.
+- **04 · [Mobile-money review](#04--a-flag-should-give-an-analyst-somewhere-to-start).** See what an analyst gets beyond the score.
+- **05 · [Order handoff](#05--one-order-should-create-one-ticket).** Reproduce a duplicate ticket without connecting a till.
 
-[See the illustrated Bench Record](./BENCH-RECORD.md) for how I distinguish a finding from the next decision in a customer handoff.
+Every entry includes a way to repeat the check and a limit on what you can conclude. No production accounts or customer records required. [See the illustrated Bench Record](./BENCH-RECORD.md) for how I document the next decision when a check is inconclusive.
 
 ## 01 · Evidence must survive the handoff
 
@@ -73,6 +70,20 @@ A queue with just a risk score can tell an analyst which case to open first. It 
 
 [Pinned source](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System/blob/1030a9031d19b219a0a94df25e7a8eeef3892760/examples/review_demo.py) · [Passing GitHub Actions run](https://github.com/DANIELKILONZI/Mobile-Money-Fraud-DNA-System/actions/runs/48552458024)
 
+## 05 · One order should create one ticket
+
+**n8n Workflow Rehearsals · duplicate writes**
+
+Two workers receive the same order. Both ask whether it exists. Both get “no” before either writes. In the mock kitchen, both tickets print. Retrying less often doesn’t close the gap between reading and writing.
+
+**Design choice:** Make creation and the uniqueness check one operation using the external order reference. An identical retry gets the original ticket. A changed payload under the same reference needs review; an unavailable lookup is not evidence that a ticket doesn’t exist.
+
+**Try it:** Download [the order-race script](./workflow-rehearsals/POS-ORDER-RACE.cjs), then run `node POS-ORDER-RACE.cjs`. The unsafe control gives two tickets; atomic create-or-return gives one. Or [import the n8n rehearsal](./workflow-rehearsals/03-one-order-two-kitchen-tickets.n8n.json), keep it inactive, run it manually and inspect **Run 5 POS Reliability Checks**. The five checks cover the unsafe control, the atomic write, a lost reply, a changed payload and an unavailable lookup.
+
+**Where the proof stops:** This is an in-memory model and an inactive n8n rehearsal. It doesn’t show that a real till or kitchen printer enforces uniqueness. In a real installation, test that boundary separately.
+
+[Read the test instructions](./workflow-rehearsals/README.md#try-each-one) · [Play the lost-reply exercise in a browser](https://danielkilonzi.github.io/silicon-oath/lab/the-lost-reply.html)
+
 ---
 
-[Back to the GitHub profile](https://github.com/DANIELKILONZI)
+[Back to the GitHub profile](https://github.com/DANIELKILONZI) · [Work with Daniel](./WORK-WITH-ME.md)
