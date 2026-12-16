@@ -22,6 +22,8 @@ I work on the awkward cases: a phone that rings without an answer screen, peers 
 
 [**See source, test limits and two more experiments**](./FIELDNOTES.md#pick-a-claim-to-check): Python and JavaScript wire bytes, and a synthetic mobile-money analyst review.
 
+**Field essay:** [Four Seconds Between Fortresses](https://mullahsblog254.blogspot.com/2026/12/four-seconds-between-fortresses.html). A USB detector joined events from two devices, and a diagnostic invented a 98% score with no readings. Here’s what I changed.
+
 ## Bring me one job
 
 - **Facilities or fleet:** Make a queue screen, kiosk or managed Android device recover after a restart. [Try the stale-screen test](./STALE-SCREEN-TEST.md).
