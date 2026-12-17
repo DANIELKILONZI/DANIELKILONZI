@@ -24,6 +24,8 @@ I work on the awkward cases: a phone that rings without an answer screen, peers 
 
 **Field essay:** [Four Seconds Between Fortresses](https://mullahsblog254.blogspot.com/2026/12/four-seconds-between-fortresses.html). A USB detector joined events from two devices, and a diagnostic invented a 98% score with no readings. Here’s what I changed.
 
+**Hack The Box record:** [Hall of Fame](https://mullahsblog254.blogspot.com/2026/12/hall-of-fame-129-hack-box-completions.html). The full roll of 129 completions, including all six Fortresses. **Pro Hacker** is my Labs rank; **Master III** is my XP title.
+
 ## Bring me one job
 
 - **Facilities or fleet:** Make a queue screen, kiosk or managed Android device recover after a restart. [Try the stale-screen test](./STALE-SCREEN-TEST.md).
