@@ -26,6 +26,14 @@ I work on the awkward cases: a phone that rings without an answer screen, peers 
 
 **Hack The Box record:** [Hall of Fame](https://mullahsblog254.blogspot.com/2026/12/hall-of-fame-129-hack-box-completions.html). The full roll of 129 completions, including all six Fortresses. **Pro Hacker** is my Labs rank; **Master III** is my XP title.
 
+## Bench Notes
+
+Three case studies in what a passing check can miss. Start with **The Commit Point** if you only have time for one.
+
+- [**The Commit Point**](https://mullahsblog254.blogspot.com/2026/12/the-commit-point-what-survives-sqlite.html): A SQLite restore can leave eight rows in place and still mix old and new data. The crash rehearsal checks which generation each record belongs to.
+- [**Frame 512**](https://mullahsblog254.blogspot.com/2026/12/blog-post_16.html): Keep 512 readings from before the trigger. Then test whether the parser notices when 256 records never arrive.
+- [**The Weight of Two Microseconds**](https://mullahsblog254.blogspot.com/2026/12/blog-post.html): A 300 µs sampling interval can make 1, 4, and 180 µs cutoffs look identical. The software checks passed; the physical cutoff still needs a bench measurement.
+
 ## Bring me one job
 
 - **Facilities or fleet:** Make a queue screen, kiosk or managed Android device recover after a restart. [Try the stale-screen test](./STALE-SCREEN-TEST.md).
